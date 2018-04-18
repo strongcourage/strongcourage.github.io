@@ -16,6 +16,7 @@
 title: Manh-Dung Nguyen
 email: nguyenmanhdung1710@gmail.com
 description: > # this means to ignore newlines until "baseurl:"
+      Writing is Thinking!
       Hard work beats talent when talent doesn't work hard - Kevin Durant
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "http://strongcourage.github.com" # the base hostname & protocol for your site, e.g. http://example.com
