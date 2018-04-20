@@ -22,12 +22,11 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "http://strongcourage.github.com" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: dungnm1710
 github_username:  strongcourage
-#scholar_username: Bhargava Shastry
-#keybase_username: bshastry
-#linkedin_username: bhargavashastry
 # Build settings
 markdown: kramdown
 theme: minima
+plugins_dir:
+  - jekyll-seo-tag
 gems:
   - jekyll-feed
 exclude:
