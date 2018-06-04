@@ -29,7 +29,7 @@ Addendum to the diploma engineering from Grenoble Institute of Technology</span>
 <span style="color:blue">Feb 19-20, 2017</span>. Attended the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/), Singapore
 
 ### __Publications__ [[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao)
-Semantic Program Repair Using a Reference Implementation [[paper]]({{ site.url }}/pubs/icse18-semgraft.pdf) \\
+Semantic Program Repair Using a Reference Implementation [[paper]]({{ site.url }}/pubs/icse18-semgraft.pdf) [[slides]]({{ site.url }}/pubs/slides-icse18-semgraft.pdf) \\
 <span style="color:grey">Sergey Mechtaev, *Manh-Dung Nguyen\**, Yannic Noller, Lars Grunske and Abhik Roychoudhury \\
 ICSE 2018</span>
 
