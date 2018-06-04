@@ -24,6 +24,7 @@ BS., Information Systems and Communication (PFIEV) \\
 Addendum to the diploma engineering from Grenoble Institute of Technology</span>
 
 ### __News__
+<span style="color:blue">Jul 09-13, 2018</span>. I got a travel grant to attend [ISSISP'18](https://cs.anu.edu.au/cybersec/issisp2018/), Australia \\
 <span style="color:blue">Dec 14, 2017</span>. Our paper on program repair using a reference implementation has been accepted to [ICSE'18](https://www.icse2018.org/) \\
 <span style="color:blue">Aug 03, 2017</span>. Our paper on directed greybox fuzzing has been accepted to [CCS'17](https://ccs2017.sigsac.org/) \\
 <span style="color:blue">Feb 19-20, 2017</span>. Attended the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/), Singapore
