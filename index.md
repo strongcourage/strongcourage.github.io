@@ -5,8 +5,7 @@
 layout: home
 ---
 
-Bonjour! I am a PhD student at the Université Grenoble Alpes, advised by Richard Bonichon (CEA LIST) and Prof. Roland Groz. My research interests are in software security, greybox fuzzing, binary program analysis and machine learning.
-
+Bonjour! I am a PhD student at the Université Grenoble Alpes, advised by Dr. Richard Bonichon (CEA LIST) and Prof. Roland Groz. I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) at National University of Singapore. My research interests lie in software security, greybox fuzzing, binary program analysis and machine learning. 
 ### __Education__
 <span style="color:blue">Nov, 2017 - now.</span>
 PhD., Computer Science \\
@@ -15,13 +14,13 @@ Laboratory for Integration of Systems and Technology (CEA LIST)</span>
 
 <span style="color:blue">Sep, 2012 - Sep, 2013.</span>
 MSc., Networking and Telecommunications \\
-<span style="color:grey">University of Paris Sud, France \\
+<span style="color:grey">Université Paris Sud, France \\
 Diploma jointly accredited by École normale supérieure Cachan</span>
 
 <span style="color:blue">Sep, 2007 - Jul, 2012.</span>
 BS., Information Systems and Communication (PFIEV) \\
 <span style="color:grey">Hanoi University of Science and Technology, Vietnam \\
-Addendum to the diploma engineering from Grenoble Institute of Technology</span>
+Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
 ### __News__
 <span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/), France \\
@@ -45,26 +44,26 @@ Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{ site.url }}/
 Technical Report</span>
 
 ### __Experience__
-<span style="color:blue">Aug, 2015 - Oct, 2017</span>
+<span style="color:blue">Aug, 2015 - Oct, 2017.</span>
 Research Assistant \\
 <span style="color:grey">TSUNAMi Research Lab, advised by Prof. Abhik Roychoudhury, National University of Singapore</span>
 
-<span style="color:blue">Mar, 2015 - Jul, 2015</span>
+<span style="color:blue">Mar, 2015 - Jul, 2015.</span>
 Research Intern \\
 <span style="color:grey">TSUNAMi Research Lab, advised by Prof. Abhik Roychoudhury, National University of Singapore</span>
 
-<span style="color:blue">Oct, 2014 - Feb, 2015</span>
+<span style="color:blue">Oct, 2014 - Feb, 2015.</span>
 Research Intern \\
 <span style="color:grey">PL & SE Research Lab, advised by Prof. Joxan Jaffar, National University of Singapore</span>
 
-<span style="color:blue">Oct, 2013 - Sep, 2014</span>
+<span style="color:blue">Oct, 2013 - Sep, 2014.</span>
 Software Engineer \\
 <span style="color:grey">Toshiba Software Development, Vietnam</span>
 
-<span style="color:blue">Apr, 2013 - Sep, 2013</span>
+<span style="color:blue">Apr, 2013 - Sep, 2013.</span>
 Graduate Research Intern \\
-<span style="color:grey">Orange Labs Product & Services, advised by Saïd Gharout and Jacques Traoré, France</span>
+<span style="color:grey">Orange Labs Product & Services, advised by Dr. Saïd Gharout and Dr. Jacques Traoré, France</span>
 
 ### __Teaching__
-<span style="color:blue">Jan, 2017 - May, 2017</span>
+<span style="color:blue">Jan, 2017 - May, 2017.</span>
 [CS1010E] Programming Methodology, National University of Singapore
