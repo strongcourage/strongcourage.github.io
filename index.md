@@ -5,7 +5,7 @@
 layout: home
 ---
 
-Bonjour! I am a PhD student at the Université Grenoble Alpes, advised by Dr. Richard Bonichon (CEA LIST) and Prof. Roland Groz. I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) at National University of Singapore. My research interests lie in software security, greybox fuzzing, binary program analysis and machine learning. 
+Bonjour! I am a PhD student at the Université Grenoble Alpes, advised by Dr. Richard Bonichon (CEA LIST) and Prof. Roland Groz. I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in automatic bug finding and software repair, binary program analysis and machine learning in cybersecurity. 
 ### __Education__
 <span style="color:blue">Nov, 2017 - now.</span>
 PhD., Computer Science \\
@@ -18,7 +18,7 @@ MSc., Networking and Telecommunications \\
 Diploma jointly accredited by École normale supérieure Cachan</span>
 
 <span style="color:blue">Sep, 2007 - Jul, 2012.</span>
-BS., Information Systems and Communication (PFIEV) \\
+BS., Information Systems and Communication ([PFIEV](http://www.grenoble-inp.fr/reseaux-et-partenariats/le-programme-de-formation-d-ingenieurs-d-excellence-au-vietnam-pfiev--763587.kjsp)) \\
 <span style="color:grey">Hanoi University of Science and Technology, Vietnam \\
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
