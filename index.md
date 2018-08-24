@@ -41,7 +41,7 @@ CCS 2017</span>
 
 Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{ site.url }}/pubs/secuav.pdf) \\
 <span style="color:grey">**Manh-Dung Nguyen**, Naipeng Dong and Abhik Roychoudhury \\
-Technical Report</span>
+Technical Report (in collaboration with Airbus)</span>
 
 ### __Experience__
 <span style="color:blue">Aug, 2015 - Oct, 2017.</span>
