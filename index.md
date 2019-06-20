@@ -31,15 +31,15 @@ Addendum to the diploma engineering from Université Grenoble Alpes</span>
 <span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/)
 
 ### __Publications__ [[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao)
-Semantic Program Repair Using a Reference Implementation [[paper]]({{ site.url }}/pubs/icse18-semgraft.pdf) [[slides]]({{ site.url }}/slides/icse18-semgraft.pdf) [artifact (TBA)] \\
+Semantic Program Repair Using a Reference Implementation [[paper]]({{site.url}}/pubs/icse18-semgraft.pdf) [[slides]]({{site.url}}/slides/icse18-semgraft.pdf) [artifact (TBA)] \\
 <span style="color:grey">Sergey Mechtaev\*, **Manh-Dung Nguyen\***, Yannic Noller, Lars Grunske and Abhik Roychoudhury \\
 ICSE 2018 (\*joint first authors)</span>
 
-Directed Greybox Fuzzing [[paper]]({{ site.url }}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) \\
+Directed Greybox Fuzzing [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) \\
 <span style="color:grey">Marcel Böhme, Van-Thuan Pham, **Manh-Dung Nguyen** and Abhik Roychoudhury \\
 CCS 2017</span>
 
-Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{ site.url }}/pubs/secuav.pdf) \\
+Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{site.url}}/pubs/secuav.pdf) \\
 <span style="color:grey">**Manh-Dung Nguyen**, Naipeng Dong and Abhik Roychoudhury \\
 Technical Report (in collaboration with Airbus)</span>
 
@@ -68,4 +68,4 @@ Graduate Research Intern \\
 <span style="color:blue">Jan, 2017 - May, 2017.</span>
 [CS1010E] Programming Methodology, National University of Singapore \\
 <span style="color:blue">Sep, 2019 - Jan, 2020.</span>
-[M3101] Principes des systèmes d'exploitation , IUT d'Orsay
+[M3101] Principes des systèmes d'exploitation, IUT d'Orsay
