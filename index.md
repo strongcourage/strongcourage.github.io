@@ -23,12 +23,12 @@ BS., Information Systems and Communication ([PFIEV](http://www.grenoble-inp.fr/r
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
 ### __News__
-<span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/), France \\
-<span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate in [CISPA Summer School'18](https://cispa.saarland/summer-school/), Germany \\
-<span style="color:blue">Jul 09 - 13, 2018</span>. I got a travel grant to attend [ISSISP'18](https://cs.anu.edu.au/cybersec/issisp2018/), Australia \\
-<span style="color:blue">Dec 14, 2017</span>. Our paper on program repair using a reference implementation has been accepted to [ICSE'18](https://www.icse2018.org/), Sweden \\
-<span style="color:blue">Aug 03, 2017</span>. Our paper on directed greybox fuzzing has been accepted to [CCS'17](https://ccs2017.sigsac.org/), USA \\
-<span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/), Singapore
+<span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/)\\
+<span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate in [CISPA Summer School'18](https://cispa.saarland/summer-school/)\\
+<span style="color:blue">Jul 09 - 13, 2018</span>. I got a travel grant to attend [ISSISP'18](https://cs.anu.edu.au/cybersec/issisp2018/)\\
+<span style="color:blue">Dec 14, 2017</span>. Our paper on program repair using a reference implementation has been accepted to [ICSE'18](https://www.icse2018.org/)\\
+<span style="color:blue">Aug 03, 2017</span>. Our paper on directed greybox fuzzing has been accepted to [CCS'17](https://ccs2017.sigsac.org/)\\
+<span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/)
 
 ### __Publications__ [[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao)
 Semantic Program Repair Using a Reference Implementation [[paper]]({{ site.url }}/pubs/icse18-semgraft.pdf) [[slides]]({{ site.url }}/slides/icse18-semgraft.pdf) [artifact (TBA)] \\
@@ -66,4 +66,6 @@ Graduate Research Intern \\
 
 ### __Teaching__
 <span style="color:blue">Jan, 2017 - May, 2017.</span>
-[CS1010E] Programming Methodology, National University of Singapore
+[CS1010E] Programming Methodology, National University of Singapore \\
+<span style="color:blue">Sep, 2019 - Jan, 2020.</span>
+[M3101] Principes des systèmes d'exploitation , IUT d'Orsay
