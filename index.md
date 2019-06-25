@@ -32,11 +32,11 @@ Addendum to the diploma engineering from Université Grenoble Alpes</span>
 <span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/)
 
 ### __Publications__ [[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao)
-Semantic Program Repair Using a Reference Implementation [[paper]]({{site.url}}/pubs/icse18-semgraft.pdf) [[slides]]({{site.url}}/slides/icse18-semgraft.pdf) [artifact (TBA)] \\
+Semantic Program Repair Using a Reference Implementation [[paper]]({{site.url}}/pubs/icse18-semgraft.pdf) [[slides]]({{site.url}}/slides/icse18-semgraft.pdf)\\
 <span style="color:grey">Sergey Mechtaev\*, **Manh-Dung Nguyen\***, Yannic Noller, Lars Grunske and Abhik Roychoudhury \\
 ICSE 2018 (\*joint first authors)</span>
 
-Directed Greybox Fuzzing [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) \\
+Directed Greybox Fuzzing [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) [[my post]](http://strongcourage.github.io/2019/06/20/aflgo.html) \\
 <span style="color:grey">Marcel Böhme, Van-Thuan Pham, **Manh-Dung Nguyen** and Abhik Roychoudhury \\
 CCS 2017</span>
 
