@@ -6,6 +6,7 @@ layout: home
 ---
 
 Bonjour! I am a PhD student at the Université Grenoble Alpes, advised by Dr. Richard Bonichon (CEA LIST) and Prof. Roland Groz. I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in automatic bug finding and software repair, binary program analysis and machine learning in cybersecurity. [[My CV]]({{ site.url }}/pubs/resume.pdf)
+
 ### __Education__
 <span style="color:blue">Nov, 2017 - now.</span>
 PhD., Computer Science \\
@@ -42,6 +43,17 @@ CCS 2017</span>
 Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{site.url}}/pubs/secuav.pdf) \\
 <span style="color:grey">**Manh-Dung Nguyen**, Naipeng Dong and Abhik Roychoudhury \\
 Technical Report (in collaboration with Airbus)</span>
+
+### __Bugs__
+
+I found and reported the following bugs, some of them have been fixed. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
+
+1. [gif2png](https://gitlab.com/esr/gif2png): [#5](https://gitlab.com/esr/gif2png/issues/5), [#6](https://gitlab.com/esr/gif2png/issues/6) -- [awesome fix](https://gitlab.com/esr/gif2png/commit/a8a761561b2a071e7452a00868efd5bdf795c443) (see more [my post](http://strongcourage.github.io/2019/06/22/story.html))
+2. [GIFLIB](https://sourceforge.net/projects/giflib/): [#135](https://sourceforge.net/p/giflib/bugs/135/) -- [fix](https://sourceforge.net/p/giflib/code/ci/46dc70610c99fa67889e57ab371babb021060cf7/tree/gifcolor.c?diff=acb416b93e5f5e9e9bac135a0b91f3155b6d6d77), [#136](https://sourceforge.net/p/giflib/bugs/136/) -- [fix](https://sourceforge.net/p/giflib/code/ci/edfa899492fd4edf5cda4949bb1daf453f609f7d/tree/gifbuild.c?diff=d5cd5d0d7db9fa1b138eb01c959c86cd83adbeb8)
+3. [PHP](https://php.net/): [#78182](https://bugs.php.net/bug.php?id=78182) -- [fix](http://git.php.net/?p=php-src.git;a=commit;h=268b5fec8e42e82dce398b86a4970ad8875978d3)
+4. [cmft](https://github.com/dariomanesku/cmft): [#46 -- #54](https://github.com/dariomanesku/cmft/issues/created_by/strongcourage) -- who cares ;)
+5. [pdf2json](https://github.com/flexpaper/pdf2json): [#24 -- #39](https://github.com/flexpaper/pdf2json/issues/created_by/strongcourage) -- who cares ;)
+6. [astc-encoder](https://github.com/ARM-software/astc-encoder): [#35 -- #38](https://github.com/ARM-software/astc-encoder/issues/created_by/strongcourage) -- who cares ;)
 
 ### __Experience__
 <span style="color:blue">Aug, 2015 - Oct, 2017.</span>
