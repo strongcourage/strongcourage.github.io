@@ -80,7 +80,10 @@ Graduate Research Intern \\
 ### __Teaching__
 <span style="color:blue">Jan, 2017 - May, 2017.</span>
 [CS1010E] Programming Methodology\\
-<span style="color:grey">TD, 30h, National University of Singapore</span>\\
+<span style="color:grey">TD, 20h, National University of Singapore</span>\\
 <span style="color:blue">Sep, 2019 - Jan, 2020.</span>
 [M3101] Principes des systèmes d'exploitation\\
-<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>
+<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>\\
+<span style="color:blue">Feb, 2020 - Jun, 2020.</span>
+[M2103] Bases de la programmation orientée objets\\
+<span style="color:grey">TP, 21h, IUT d'Orsay</span>
