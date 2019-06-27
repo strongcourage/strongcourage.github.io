@@ -24,6 +24,7 @@ BS., Information Systems and Communication ([PFIEV](http://www.grenoble-inp.fr/r
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
 ### __News__
+<span style="color:blue">Jun 20, 2018</span>. I start writing [technical blogs](http://strongcourage.github.io/blog/)\\
 <span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/)\\
 <span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate in [CISPA Summer School'18](https://cispa.saarland/summer-school/)\\
 <span style="color:blue">Jul 09 - 13, 2018</span>. I got a travel grant to attend [ISSISP'18](https://cs.anu.edu.au/cybersec/issisp2018/)\\
