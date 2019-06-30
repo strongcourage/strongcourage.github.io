@@ -1,0 +1,14 @@
+---
+layout: page
+title: Bugs
+permalink: /bugs/
+---
+
+I found and reported the following bugs, some of them have been fixed. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
+
+1. [gif2png](https://gitlab.com/esr/gif2png): [#5](https://gitlab.com/esr/gif2png/issues/5), [#6](https://gitlab.com/esr/gif2png/issues/6) -- [[awesome patch]](https://gitlab.com/esr/gif2png/commit/a8a761561b2a071e7452a00868efd5bdf795c443) (see more [my post](http://strongcourage.github.io/2019/06/22/story.html))
+2. [GIFLIB](https://sourceforge.net/projects/giflib/): [#135](https://sourceforge.net/p/giflib/bugs/135/) -- [[patch]](https://sourceforge.net/p/giflib/code/ci/46dc70610c99fa67889e57ab371babb021060cf7/tree/gifcolor.c?diff=acb416b93e5f5e9e9bac135a0b91f3155b6d6d77), [#136](https://sourceforge.net/p/giflib/bugs/136/) -- [[patch]](https://sourceforge.net/p/giflib/code/ci/edfa899492fd4edf5cda4949bb1daf453f609f7d/tree/gifbuild.c?diff=d5cd5d0d7db9fa1b138eb01c959c86cd83adbeb8)
+3. [PHP](https://php.net/): [#78182](https://bugs.php.net/bug.php?id=78182) -- [[patch]](http://git.php.net/?p=php-src.git;a=commit;h=268b5fec8e42e82dce398b86a4970ad8875978d3)
+4. [cmft](https://github.com/dariomanesku/cmft): [#{46 -- 54}](https://github.com/dariomanesku/cmft/issues/created_by/strongcourage) -- who cares ;)
+5. [pdf2json](https://github.com/flexpaper/pdf2json): [#{24 -- 39}](https://github.com/flexpaper/pdf2json/issues/created_by/strongcourage) -- who cares ;)
+6. [astc-encoder](https://github.com/ARM-software/astc-encoder): [#{35 -- 38}](https://github.com/ARM-software/astc-encoder/issues/created_by/strongcourage) -- who cares ;)
