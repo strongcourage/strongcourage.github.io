@@ -48,6 +48,3 @@ Graduate Research Intern \\
 <span style="color:blue">Sep, 2019 - Jan, 2020.</span>
 [M3101] Principes des systèmes d'exploitation\\
 <span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>\\
-<span style="color:blue">Feb, 2020 - Jun, 2020.</span>
-[M2103] Bases de la programmation orientée objets\\
-<span style="color:grey">TP, 21h, IUT d'Orsay</span>
