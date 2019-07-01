@@ -47,4 +47,4 @@ Graduate Research Intern \\
 <span style="color:grey">TD, 20h, National University of Singapore</span>\\
 <span style="color:blue">Sep, 2019 - Jan, 2020.</span>
 [M3101] Principes des systèmes d'exploitation\\
-<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>\\
+<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>
