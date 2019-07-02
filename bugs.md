@@ -12,3 +12,4 @@ I found and reported the following bugs, some of them have been fixed. See more 
 4. [cmft](https://github.com/dariomanesku/cmft): [#{46 -- 54}](https://github.com/dariomanesku/cmft/issues/created_by/strongcourage) -- who cares ;)
 5. [pdf2json](https://github.com/flexpaper/pdf2json): [#{24 -- 39}](https://github.com/flexpaper/pdf2json/issues/created_by/strongcourage) -- who cares ;)
 6. [astc-encoder](https://github.com/ARM-software/astc-encoder): [#{35 -- 38}](https://github.com/ARM-software/astc-encoder/issues/created_by/strongcourage) -- who cares ;)
+7. [PoDoFo](https://sourceforge.net/projects/podofo/): [#56](https://sourceforge.net/p/podofo/tickets/56/), [#57](https://sourceforge.net/p/podofo/tickets/57/)
