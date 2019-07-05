@@ -12,5 +12,5 @@ I found and reported the following bugs, some of them have been fixed. See more 
 3. [PHP](https://php.net/): [#78182](https://bugs.php.net/bug.php?id=78182) -- [[patch]](http://git.php.net/?p=php-src.git;a=commit;h=268b5fec8e42e82dce398b86a4970ad8875978d3)
 4. [cmft](https://github.com/dariomanesku/cmft): [#{46 -- 54}](https://github.com/dariomanesku/cmft/issues/created_by/strongcourage) -- who cares ;)
 5. [pdf2json](https://github.com/flexpaper/pdf2json): [#{24 -- 39}](https://github.com/flexpaper/pdf2json/issues/created_by/strongcourage) -- who cares ;)
-6. [astc-encoder](https://github.com/ARM-software/astc-encoder): [#{35 -- 38}](https://github.com/ARM-software/astc-encoder/issues/created_by/strongcourage) -- who cares ;)
-7. [PoDoFo](https://sourceforge.net/projects/podofo/): [#56](https://sourceforge.net/p/podofo/tickets/56/), [#57](https://sourceforge.net/p/podofo/tickets/57/), [#58](https://sourceforge.net/p/podofo/tickets/58/)
+6. [astc-encoder](https://github.com/ARM-software/astc-encoder): [#{35 -- 38}](https://github.com/ARM-software/astc-encoder/issues/created_by/strongcourage) -- [[long patch for all bugs]](https://github.com/ARM-software/astc-encoder/pull/48/commits/5a9c9520e4e370cf3ad17ca6c01b492d91876fd6)
+7. [PoDoFo](https://sourceforge.net/projects/podofo/): [#56](https://sourceforge.net/p/podofo/tickets/56/), [#57](https://sourceforge.net/p/podofo/tickets/57/), [#58](https://sourceforge.net/p/podofo/tickets/58/) -- who cares ;)
