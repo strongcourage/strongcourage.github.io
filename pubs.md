@@ -16,4 +16,4 @@ Marcel Böhme, Van-Thuan Pham, <span style="color:red">Manh-Dung Nguyen</span> a
 
 * Formal Security Analysis of Unmanned Aircraft Systems [[report]]({{site.url}}/pubs/secuav.pdf) \\
 <span style="color:red">Manh-Dung Nguyen</span>, Naipeng Dong and Abhik Roychoudhury \\
-**Technical Report** (in collaboration with Airbus)
+**Technical Report** (in collaboration with Airbus in the [Skyways project](https://www.airbus.com/newsroom/press-releases/en/2019/03/airbus-skyways-drone-trials-worlds-first-shoretoship-deliveries.html))
