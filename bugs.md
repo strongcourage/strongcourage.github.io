@@ -22,6 +22,7 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 9. [tinyexr](https://github.com/syoyo/tinyexr): [#124](https://github.com/syoyo/tinyexr/issues/124) -- [[patch]](https://github.com/syoyo/tinyexr/commit/a685e3332f61cd4e59324bf3f669d36973d64270)
 10. [ngiflib](https://github.com/miniupnp/ngiflib): [#13](https://github.com/miniupnp/ngiflib/issues/13); [#14](https://github.com/miniupnp/ngiflib/issues/14)
 11. [sam2p](https://github.com/pts/sam2p): [#66](https://github.com/pts/sam2p/issues/66) -- [[patch]](https://github.com/pts/sam2p/commit/b953f63307c4a83fa4615a4863e3fb250205cd98); [#67](https://github.com/pts/sam2p/issues/67) -- [[patch]](https://github.com/pts/sam2p/commit/1d62cf8964bfcafa6561c4c3bb66d4aa4c529a73)
+12. [openexr](https://github.com/openexr/openexr): [#491](https://github.com/openexr/openexr/issues/491); [#493](https://github.com/openexr/openexr/issues/493); [#494](https://github.com/openexr/openexr/issues/494) 
 
 ### Misc
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
