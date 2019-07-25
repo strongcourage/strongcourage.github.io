@@ -23,6 +23,8 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 10. [ngiflib](https://github.com/miniupnp/ngiflib): [#13](https://github.com/miniupnp/ngiflib/issues/13); [#14](https://github.com/miniupnp/ngiflib/issues/14)
 11. [sam2p](https://github.com/pts/sam2p): [#66](https://github.com/pts/sam2p/issues/66) -- [[patch]](https://github.com/pts/sam2p/commit/b953f63307c4a83fa4615a4863e3fb250205cd98); [#67](https://github.com/pts/sam2p/issues/67) -- [[patch]](https://github.com/pts/sam2p/commit/1d62cf8964bfcafa6561c4c3bb66d4aa4c529a73)
 12. [openexr](https://github.com/openexr/openexr): [#491](https://github.com/openexr/openexr/issues/491) -- [[patch]](https://github.com/openexr/openexr/commit/8b5370c688a7362673c3a5256d93695617a4cd9a); [#493](https://github.com/openexr/openexr/issues/493) -- [[patch]](https://github.com/openexr/openexr/commit/74504503cff86e986bac441213c403b0ba28d58f); [#494](https://github.com/openexr/openexr/issues/494) -- [[patch]](https://github.com/openexr/openexr/commit/6bb36714528a9563dd3b92720c5063a1284b86f8)
+13. [libsixel](https://github.com/saitoha/libsixel): [#97](https://github.com/saitoha/libsixel/issues/97)
+14. [libofx](https://github.com/libofx/libofx): [#24](https://github.com/libofx/libofx/issues/24)
 
 ### Misc
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
