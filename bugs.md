@@ -26,6 +26,7 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 13. [libsixel](https://github.com/saitoha/libsixel): [#97](https://github.com/saitoha/libsixel/issues/97)
 14. [libofx](https://github.com/libofx/libofx): [#24](https://github.com/libofx/libofx/issues/24) -- [[patch]](https://github.com/libofx/libofx/commit/6ff3282d001436b606510894bf8c2c05776bd7f8)
 15. [pdfalto](https://github.com/kermitt2/pdfalto): [#63](https://github.com/kermitt2/pdfalto/issues/63); [#64](https://github.com/kermitt2/pdfalto/issues/64); [#65](https://github.com/kermitt2/pdfalto/issues/65); [#66](https://github.com/kermitt2/pdfalto/issues/66)
+16. [matio](https://github.com/tbeu/matio): [#121](https://github.com/tbeu/matio/issues/121)
 
 ### Misc
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
