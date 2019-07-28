@@ -4,7 +4,7 @@ layout: default
 
 <div class="home">
 
-  <h1 class="page-heading">Posts</h1>
+  <!-- <h1 class="page-heading">Posts</h1> -->
   
   {{ content }}
 
@@ -21,5 +21,13 @@ layout: default
   </ul>
 
   <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
+
+  <!-- START OF RELEVANT PART -->
+  <div
+    class="just-comments"
+    data-allowguests="true"
+    data-apikey="e3ed0be3-eba9-47f3-bebe-b66a36d69a3b">
+  </div>
+  <!-- END OF RELEVANT PART -->
 
 </div>
