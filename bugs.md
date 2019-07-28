@@ -8,7 +8,7 @@ permalink: /bugs/
 
 "*3 Biggest Software Lies: (1) The program’s fully tested and bug-free. (2) We’re working on the documentation. (3) Of course we can modify it.*" -- Anonymous
 
-## Repos
+## Repos ([pwnfuzzsec](https://github.com/pwnfuzzsec))
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
 2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
 3. [ML&Sec](https://github.com/strongcourage/mlsec): Research papers on machine learning based techniques for security (e.g., binary analysis, software testing, fuzzing).
@@ -36,6 +36,6 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 15. [pdfalto](https://github.com/kermitt2/pdfalto): [#63](https://github.com/kermitt2/pdfalto/issues/63); [#64](https://github.com/kermitt2/pdfalto/issues/64); [#65](https://github.com/kermitt2/pdfalto/issues/65); [#66](https://github.com/kermitt2/pdfalto/issues/66)
 16. [matio](https://github.com/tbeu/matio): [#121](https://github.com/tbeu/matio/issues/121)
 17. [vcftools](https://github.com/vcftools/vcftools): [#140](https://github.com/vcftools/vcftools/issues/140) -- [[patch]](https://github.com/vcftools/vcftools/commit/954e607474d11c7b09bc330454c4cac2c18b8ac4)
-18. [GNU patch](http://git.savannah.gnu.org/cgit/patch.git): [#56681](https://savannah.gnu.org/bugs/index.php?56681)
-19. [GNU LibreDWG](https://github.com/LibreDWG/libredwg): [#126 (8 bugs)](https://github.com/LibreDWG/libredwg/issues/126)
-20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138)
+18. [GNU patch](http://git.savannah.gnu.org/cgit/patch.git): [#56681](https://savannah.gnu.org/bugs/index.php?56681); [#56683](https://savannah.gnu.org/bugs/index.php?56683); [#56684](https://savannah.gnu.org/bugs/index.php?56684)
+19. [GNU LibreDWG](https://github.com/LibreDWG/libredwg): [#126 (14 bugs)](https://github.com/LibreDWG/libredwg/issues/126)
+20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138); [#139](https://github.com/strukturag/libheif/issues/139)
