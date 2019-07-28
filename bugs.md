@@ -8,14 +8,14 @@ permalink: /bugs/
 
 "*3 Biggest Software Lies: (1) The program’s fully tested and bug-free. (2) We’re working on the documentation. (3) Of course we can modify it.*" -- Anonymous
 
-## Repos ([pwnfuzzsec](https://github.com/pwnfuzzsec))
+## **Repos** ([pwnfuzzsec](https://github.com/pwnfuzzsec))
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
 2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
 3. [ML&Sec](https://github.com/strongcourage/mlsec): Research papers on machine learning based techniques for security (e.g., binary analysis, software testing, fuzzing).
 5. [My PoCs](https://github.com/strongcourage/PoCs): The bug-o-rama trophy case.
-<!-- 4. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): Widely-used targets in the fuzzing literature with building scripts (stay tuned ...). -->
+4. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets in the fuzzing literature.
 
-## Bugs
+## **Bugs**
 I found and reported the following bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
 
 0. [GNU binutils](https://www.gnu.org/software/binutils/): CVE--2017--{[8392](https://sourceware.org/bugzilla/show_bug.cgi?id=21409),[8393](https://sourceware.org/bugzilla/show_bug.cgi?id=21412),[8394](https://sourceware.org/bugzilla/show_bug.cgi?id=21414),[8395](https://sourceware.org/bugzilla/show_bug.cgi?id=21431),[8396](https://sourceware.org/bugzilla/show_bug.cgi?id=21432),[8397](https://sourceware.org/bugzilla/show_bug.cgi?id=21434),[8398](https://sourceware.org/bugzilla/show_bug.cgi?id=21438)} (all bugs were fixed, thanks to [AFLGo](https://github.com/strongcourage/aflgo))

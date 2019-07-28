@@ -1,10 +1,10 @@
 ---
-layout: page
+layout: pagenotitle
 title: Whoami
 permalink: /whoami/
 ---
 
-#### __Education__
+## __Education__
 <span style="color:blue">Nov, 2017 - now.</span>
 PhD., Computer Science \\
 <span style="color:grey">Université Grenoble Alpes, France \\
@@ -20,7 +20,7 @@ BS., Information Systems and Communication ([PFIEV](http://www.grenoble-inp.fr/r
 <span style="color:grey">Hanoi University of Science and Technology, Vietnam \\
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
-#### __Experience__
+## __Experience__
 <span style="color:blue">Aug, 2015 - Oct, 2017.</span>
 Research Assistant \\
 <span style="color:grey">TSUNAMi Research Lab, advised by Prof. Abhik Roychoudhury, National University of Singapore</span>
@@ -41,7 +41,7 @@ Software Engineer \\
 Graduate Research Intern \\
 <span style="color:grey">Orange Labs Product & Services, advised by Dr. Saïd Gharout and Dr. Jacques Traoré, France</span>
 
-#### __Teaching__
+## __Teaching__
 <span style="color:blue">Jan, 2017 - May, 2017.</span>
 [CS1010E] Programming Methodology\\
 <span style="color:grey">TD, 20h, National University of Singapore</span>\\
