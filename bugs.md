@@ -37,6 +37,7 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 16. [matio](https://github.com/tbeu/matio): [#121](https://github.com/tbeu/matio/issues/121) -- [[patch]](https://github.com/tbeu/matio/commit/5fa49ef9fc4368fe3d19b5fdaa36d8fa5e7f4606)
 17. [vcftools](https://github.com/vcftools/vcftools): [#140](https://github.com/vcftools/vcftools/issues/140) -- [[patch]](https://github.com/vcftools/vcftools/commit/954e607474d11c7b09bc330454c4cac2c18b8ac4)
 18. [GNU patch](http://git.savannah.gnu.org/cgit/patch.git): [#56681](https://savannah.gnu.org/bugs/index.php?56681); [#56683](https://savannah.gnu.org/bugs/index.php?56683); [#56684](https://savannah.gnu.org/bugs/index.php?56684)
-19. [GNU LibreDWG](https://github.com/LibreDWG/libredwg): [#126 (14 bugs)](https://github.com/LibreDWG/libredwg/issues/126)
+19. [GNU LibreDWG](https://github.com/LibreDWG/libredwg): [#126 (18 bugs)](https://github.com/LibreDWG/libredwg/issues/126) (all bugs will be fixed in the next release 0.9)
 20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138); [#139](https://github.com/strukturag/libheif/issues/139)
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
+22. [libsass](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955)
