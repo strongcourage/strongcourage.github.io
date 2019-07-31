@@ -16,7 +16,7 @@ permalink: /bugs/
 4. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets in the fuzzing literature.
 
 ## **Bugs**
-I found and reported the following bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
+I found and reported the following bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute my effort to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
 
 0. [GNU binutils](https://www.gnu.org/software/binutils/): CVE--2017--{[8392](https://sourceware.org/bugzilla/show_bug.cgi?id=21409),[8393](https://sourceware.org/bugzilla/show_bug.cgi?id=21412),[8394](https://sourceware.org/bugzilla/show_bug.cgi?id=21414),[8395](https://sourceware.org/bugzilla/show_bug.cgi?id=21431),[8396](https://sourceware.org/bugzilla/show_bug.cgi?id=21432),[8397](https://sourceware.org/bugzilla/show_bug.cgi?id=21434),[8398](https://sourceware.org/bugzilla/show_bug.cgi?id=21438)} (all bugs were fixed, thanks to [AFLGo](https://github.com/strongcourage/aflgo))
 1. [gif2png](https://gitlab.com/esr/gif2png): [#5](https://gitlab.com/esr/gif2png/issues/5), [#6](https://gitlab.com/esr/gif2png/issues/6) -- [[awesome patch by awesome dev](https://gitlab.com/esr/gif2png/commit/a8a761561b2a071e7452a00868efd5bdf795c443), [my post](http://strongcourage.github.io/2019/06/22/story.html)]
@@ -41,3 +41,4 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138); [#139](https://github.com/strukturag/libheif/issues/139)
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
 22. [libsass](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955)
+23. [Perl](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322)
