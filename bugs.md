@@ -43,4 +43,4 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138); [#139](https://github.com/strukturag/libheif/issues/139)
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
 22. [<span style="color:red">libsass</span>](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955); [#2956](https://github.com/sass/libsass/issues/2956)
-23. [<span style="color:red">Perl</span>](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325)
+23. [<span style="color:red">Perl</span>](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325); [#134326](https://rt.perl.org/Ticket/Display.html?id=134326)
