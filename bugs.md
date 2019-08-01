@@ -10,15 +10,17 @@ permalink: /bugs/
 
 ## **Repos** ([pwnfuzzsec](https://github.com/pwnfuzzsec))
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
-2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
-3. [ML&Sec](https://github.com/strongcourage/mlsec): Research papers on machine learning based techniques for security (e.g., binary analysis, software testing, fuzzing).
-5. [My PoCs](https://github.com/strongcourage/PoCs): The bug-o-rama trophy case.
-4. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets in the fuzzing literature.
+2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It 
+is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
+3. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets in the fuzzing literature. 
+4. [My PoCs](https://github.com/strongcourage/PoCs): The bug-o-rama trophy case.
+5. [ML&Sec](https://github.com/strongcourage/mlsec): Research papers on machine learning based techniques for security (e.g., binary analysis, software testing, fuzzing).
+
 
 ## **Bugs**
 I found and reported the following bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute my effort to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
 
-0. [GNU binutils](https://www.gnu.org/software/binutils/): CVE--2017--{[8392](https://sourceware.org/bugzilla/show_bug.cgi?id=21409),[8393](https://sourceware.org/bugzilla/show_bug.cgi?id=21412),[8394](https://sourceware.org/bugzilla/show_bug.cgi?id=21414),[8395](https://sourceware.org/bugzilla/show_bug.cgi?id=21431),[8396](https://sourceware.org/bugzilla/show_bug.cgi?id=21432),[8397](https://sourceware.org/bugzilla/show_bug.cgi?id=21434),[8398](https://sourceware.org/bugzilla/show_bug.cgi?id=21438)} (all bugs were fixed, thanks to [AFLGo](https://github.com/strongcourage/aflgo))
+0. [GNU Binutils](https://www.gnu.org/software/binutils/): CVE--2017--{[8392](https://sourceware.org/bugzilla/show_bug.cgi?id=21409),[8393](https://sourceware.org/bugzilla/show_bug.cgi?id=21412),[8394](https://sourceware.org/bugzilla/show_bug.cgi?id=21414),[8395](https://sourceware.org/bugzilla/show_bug.cgi?id=21431),[8396](https://sourceware.org/bugzilla/show_bug.cgi?id=21432),[8397](https://sourceware.org/bugzilla/show_bug.cgi?id=21434),[8398](https://sourceware.org/bugzilla/show_bug.cgi?id=21438)} (all bugs were fixed, thanks to [AFLGo](https://github.com/strongcourage/aflgo))
 1. [gif2png](https://gitlab.com/esr/gif2png): [#5](https://gitlab.com/esr/gif2png/issues/5), [#6](https://gitlab.com/esr/gif2png/issues/6) -- [[awesome patch by awesome dev](https://gitlab.com/esr/gif2png/commit/a8a761561b2a071e7452a00868efd5bdf795c443), [my post](http://strongcourage.github.io/2019/06/22/story.html)]
 2. [GIFLIB](https://sourceforge.net/projects/giflib/): [#135](https://sourceforge.net/p/giflib/bugs/135/) -- [[patch]](https://sourceforge.net/p/giflib/code/ci/46dc70610c99fa67889e57ab371babb021060cf7/tree/gifcolor.c?diff=acb416b93e5f5e9e9bac135a0b91f3155b6d6d77); [#136](https://sourceforge.net/p/giflib/bugs/136/) -- [[patch]](https://sourceforge.net/p/giflib/code/ci/edfa899492fd4edf5cda4949bb1daf453f609f7d/tree/gifbuild.c?diff=d5cd5d0d7db9fa1b138eb01c959c86cd83adbeb8)
 3. [PHP](https://php.net/): [#78182](https://bugs.php.net/bug.php?id=78182) -- [[patch]](http://git.php.net/?p=php-src.git;a=commit;h=268b5fec8e42e82dce398b86a4970ad8875978d3)
@@ -41,4 +43,4 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138); [#139](https://github.com/strukturag/libheif/issues/139)
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
 22. [libsass](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955)
-23. [Perl](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322)
+23. [Perl](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325)
