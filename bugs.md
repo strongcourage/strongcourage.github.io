@@ -18,7 +18,7 @@ is added to the most starred project [Awesome-Fuzzing](https://github.com/secfig
 
 
 ## **Bugs**
-I found and reported the following bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute my effort to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
+I found and reported the following security bugs. Shoutout to developers who confirmed and fixed bugs. I am very happy to contribute my effort to make open-source projects more robust. See more details in [my PoCs](https://github.com/strongcourage/PoCs).
 
 0. [<span style="color:red">**GNU Binutils**</span>](https://www.gnu.org/software/binutils/): CVE--2017--{[8392](https://sourceware.org/bugzilla/show_bug.cgi?id=21409),[8393](https://sourceware.org/bugzilla/show_bug.cgi?id=21412),[8394](https://sourceware.org/bugzilla/show_bug.cgi?id=21414),[8395](https://sourceware.org/bugzilla/show_bug.cgi?id=21431),[8396](https://sourceware.org/bugzilla/show_bug.cgi?id=21432),[8397](https://sourceware.org/bugzilla/show_bug.cgi?id=21434),[8398](https://sourceware.org/bugzilla/show_bug.cgi?id=21438)} (all bugs were fixed, thanks to [AFLGo](https://github.com/strongcourage/aflgo))
 1. [gif2png](https://gitlab.com/esr/gif2png): [#5](https://gitlab.com/esr/gif2png/issues/5), [#6](https://gitlab.com/esr/gif2png/issues/6) -- [[awesome patch by awesome dev](https://gitlab.com/esr/gif2png/commit/a8a761561b2a071e7452a00868efd5bdf795c443), [my post](http://strongcourage.github.io/2019/06/22/story.html)]
@@ -44,3 +44,4 @@ I found and reported the following bugs. Shoutout to developers who confirmed an
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
 22. [<span style="color:red">**libsass**</span>](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955); [#2956](https://github.com/sass/libsass/issues/2956)
 23. [<span style="color:red">**Perl**</span>](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325); [#134326](https://rt.perl.org/Ticket/Display.html?id=134326); [#134327](https://rt.perl.org/Ticket/Display.html?id=134327); [#134328](https://rt.perl.org/Ticket/Display.html?id=134328); [#134329](https://rt.perl.org/Ticket/Display.html?id=134329)
+24. [logrotate](https://github.com/logrotate/logrotate): [#254 (4 bugs)](https://github.com/logrotate/logrotate/issues/254)
