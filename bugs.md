@@ -12,7 +12,7 @@ permalink: /bugs/
 1. [AFLGo](https://github.com/strongcourage/aflgo): A forked project of the state-of-the-art directed fuzzer [AFLGo](https://github.com/aflgo/aflgo) that provides building script and fuzzing scripts of various real-world programs. See more [my post](http://strongcourage.github.io/2019/06/20/aflgo.html).
 2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It 
 is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
-3. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets in the fuzzing literature. 
+3. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets. 
 4. [My PoCs](https://github.com/strongcourage/PoCs): The bug-o-rama trophy case.
 5. [ML&Sec](https://github.com/strongcourage/mlsec): Research papers on machine learning based techniques for security (e.g., binary analysis, software testing, fuzzing).
 
@@ -43,5 +43,5 @@ I found and reported the following security bugs. Shoutout to developers who con
 20. [libheif](https://github.com/strukturag/libheif): [#138](https://github.com/strukturag/libheif/issues/138) -- [[patch]](https://github.com/strukturag/libheif/commit/f7399b62d7fbc596f1b2871578c1d2053bedf1dd); [#139](https://github.com/strukturag/libheif/issues/139) -- [[patch]](https://github.com/strukturag/libheif/commit/2710c930918609caaf0a664e9c7bc3dce05d5b58)
 21. [lepton](https://github.com/dropbox/lepton): [#101](https://github.com/dropbox/lepton/issues/101#issuecomment-510860651)
 22. [<span style="color:red">**libsass**</span>](https://github.com/sass/libsass): [#2955](https://github.com/sass/libsass/issues/2955); [#2956](https://github.com/sass/libsass/issues/2956)
-23. [<span style="color:red">**Perl**</span>](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325); [#134326](https://rt.perl.org/Ticket/Display.html?id=134326); [#134327](https://rt.perl.org/Ticket/Display.html?id=134327); [#134328](https://rt.perl.org/Ticket/Display.html?id=134328); [#134329](https://rt.perl.org/Ticket/Display.html?id=134329)
+23. [<span style="color:red">**Perl**</span>](https://www.cpan.org/src/README.html): [#134322](https://rt.perl.org/Ticket/Display.html?id=134322); [#134324](https://rt.perl.org/Ticket/Display.html?id=134324); [#134325](https://rt.perl.org/Ticket/Display.html?id=134325); [#134326](https://rt.perl.org/Ticket/Display.html?id=134326); [#134327](https://rt.perl.org/Ticket/Display.html?id=134327); [#134328](https://rt.perl.org/Ticket/Display.html?id=134328); [#134329](https://rt.perl.org/Ticket/Display.html?id=134329); [#134342](https://rt.perl.org/Ticket/Display.html?id=134342)
 24. [logrotate](https://github.com/logrotate/logrotate): [#254 (4 bugs)](https://github.com/logrotate/logrotate/issues/254) -- [[patch]](https://github.com/logrotate/logrotate/pull/255)
