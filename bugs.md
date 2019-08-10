@@ -9,7 +9,8 @@ permalink: /bugs/
 "*3 Biggest Software Lies: (1) The program’s fully tested and bug-free. (2) We’re working on the documentation. (3) Of course we can modify it.*" -- Anonymous
 
 ## **Repos** ([pwnfuzzsec](https://github.com/pwnfuzzsec))
-1. [AFLGo](https://github.com/aflgo/aflgo): I am one of maintainers of the state-of-the-art directed fuzzer ([[commits]](https://github.com/aflgo/aflgo/commits?author=strongcourage)[[my post]](http://strongcourage.github.io/2019/06/20/aflgo.html)).
+1. [AFLGo](https://github.com/aflgo): I am one of maintainers of the state-of-the-art directed fuzzer AFLGo ([[my post]](http://strongcourage.github.io/2019/06/20/aflgo.html)).
+<!-- [[commits]](https://github.com/aflgo/aflgo/commits?author=strongcourage) -->
 2. [Fuzzing corpus](https://github.com/strongcourage/fuzzing-corpus): A corpus, including various file formats for fuzzing multiple targets in the fuzzing literature. It 
 is added to the most starred project [Awesome-Fuzzing](https://github.com/secfigo/Awesome-Fuzzing).
 3. [Fuzzing targets](https://github.com/strongcourage/fuzzing-targets): A collection of widely-fuzzed targets. 
