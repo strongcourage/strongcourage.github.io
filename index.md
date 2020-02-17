@@ -10,7 +10,7 @@ Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA 
 ### __News__
 <span style="color:blue">Nov, 2019 - Feb, 2020</span>. I rooted all 43/43 machines on the pentesting platform [Virtual Hacking Labs](https://www.virtualhackinglabs.com/) \\
 [[my post]](http://strongcourage.github.io/2020/02/17/vhl.html) \\
-<span style="color:blue">Oct 02 - 04, 2018</span>. Google Android NextGen patron of security researchers for attending [Virus Bulletin 2019](https://www.virusbulletin.com/conference/vb2019/) [[group photo]](./images/group_vb19.png) \\
+<span style="color:blue">Oct 02 - 04, 2018</span>. Google Android NextGen patron of security researchers for attending [Virus Bulletin 2019](https://www.virusbulletin.com/conference/vb2019/) [[group photo]](./images/group_vb19.jpg) \\
 <span style="color:blue">Jun 20, 2018</span>. I start writing [technical blogs](http://strongcourage.github.io/blog/) for fun :)\\
 <span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/)\\
 <span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate in [CISPA Summer School'18](https://cispa.saarland/summer-school/)\\
