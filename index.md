@@ -8,6 +8,7 @@ layout: home
 Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (University Grenoble Alpes). I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting (greybox fuzzing & symbolic execution) and automated program repair. I aim to become a *purple* (red -- attacker + blue -- defender) security researcher.
 
 ### __News__
+<span style="color:blue">Jun 18 - 19, 2020</span>. Participating in the cyber security conference [Hack in Paris](https://hackinparis.com/) 2020\\
 <span style="color:blue">Nov, 2019 - Feb, 2020</span>. I rooted all 43/43 machines on the pentesting platform [Virtual Hacking Labs](https://www.virtualhackinglabs.com/) \\
 [[my post]](http://strongcourage.github.io/2020/02/17/vhl.html) \\
 <span style="color:blue">Oct 02 - 04, 2018</span>. Google Android NextGen patron of security researchers for attending [Virus Bulletin 2019](https://www.virusbulletin.com/conference/vb2019/) [[group photo]](./images/group_vb19.jpg) \\
