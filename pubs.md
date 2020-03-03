@@ -10,7 +10,7 @@ permalink: /pubs/
 Sergey Mechtaev\*, <span style="color:red">Manh-Dung Nguyen</span>\*, Yannic Noller, Lars Grunske and Abhik Roychoudhury\\
 **ICSE 2018** (\*joint first authors)
 
-* *Directed Greybox Fuzzing* [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) [[my post]](http://strongcourage.github.io/2019/06/20/aflgo.html) \\
+* *Directed Greybox Fuzzing* [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) [[blog]](http://strongcourage.github.io/2019/06/20/aflgo.html) \\
 Marcel Böhme, Van-Thuan Pham, <span style="color:red">Manh-Dung Nguyen</span> and Abhik Roychoudhury \\
 **CCS 2017**
 
