@@ -9,13 +9,14 @@ Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA 
 
 ### __News__
 <span style="color:blue">Jun 18 - 19, 2020</span>. Participating in the cyber security conference [Hack in Paris](https://hackinparis.com/) 2020\\
-<span style="color:blue">Mar 01, 2020</span>. I officially start my OSCP journey with [PWK 2.0](https://www.offensive-security.com/pwk-oscp/). Try Harder! [[blog]](http://strongcourage.github.io/2020/03/01/oscp.html)\\
-<span style="color:blue">Nov, 2019 - Feb, 2020</span>. I rooted all 43/43 machines on the pentesting platform [Virtual Hacking Labs](https://www.virtualhackinglabs.com/) [[blog]](http://strongcourage.github.io/2020/02/17/vhl.html) \\
+<span style="color:blue">Mar 01, 2020</span>. I officially start my OSCP journey with [PWK 2.0](https://www.offensive-security.com/pwk-oscp/). Try Harder! [[my blog]](http://strongcourage.github.io/2020/03/01/oscp.html)\\
+<span style="color:blue">Nov, 2019 - Feb, 2020</span>. I rooted all 43/43 machines on the pentesting platform [Virtual Hacking Labs](https://www.virtualhackinglabs.com/) [[my blog]](http://strongcourage.github.io/2020/02/17/vhl.html) \\
 <span style="color:blue">Oct 02 - 04, 2018</span>. Google Android NextGen patron of security researchers for attending [Virus Bulletin 2019](https://www.virusbulletin.com/conference/vb2019/) [[my badge]](./images/vb_badge.jpeg) [[group photo]](./images/group_vb19.jpg) \\
 <span style="color:blue">Jun 20, 2018</span>. I start writing [technical blogs](http://strongcourage.github.io/blog/) for fun :)\\
 <span style="color:blue">Sep 05 - 07, 2018</span>. I serve as student volunteer at [ASE'18](http://ase2018.com/) [[my badge]](./images/ase_badge.jpeg)\\
-<span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate in [CISPA Summer School'18](https://cispa.saarland/summer-school/) [[my badge]](./images/cispa_badge.jpeg)\\
+<span style="color:blue">Aug 27 - 31, 2018</span>. I got a travel grant to participate and present my poster in [CISPA Summer School'18](https://cispa.saarland/summer-school/) [[my badge]](./images/cispa_badge.jpeg)\\
 <span style="color:blue">Jul 09 - 13, 2018</span>. I got a travel grant to attend [ISSISP'18](https://cs.anu.edu.au/cybersec/issisp2018/) [[my badge]](./images/issisp_badge.jpeg)\\
+<span style="color:blue">Jun 26 - 29, 2018</span>. I attend [DIMVA'18](http://www.dimva2018.org/) and [ESSoS'18](https://distrinet.cs.kuleuven.be/events/essos/2018/index.html), which took place at CEA LIST [[my badge]](./images/dimva_badge.jpeg)\\
 <span style="color:blue">Dec 14, 2017</span>. Our paper on program repair using a reference implementation has been accepted to [ICSE'18](https://www.icse2018.org/)\\
 <span style="color:blue">Aug 03, 2017</span>. Our paper on directed greybox fuzzing has been accepted to [CCS'17](https://ccs2017.sigsac.org/)\\
 <span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/)
