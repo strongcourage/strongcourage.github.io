@@ -22,5 +22,5 @@ Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA 
 <span style="color:blue">Feb 19 - 20, 2017</span>. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/), Singapore
 
 <center>
-<a href="https://clustrmaps.com/site/1ae0j"  title="Visit tracker"><img src="//www.clustrmaps.com/map_v2.png?d=xE6teuzDm91acciPP_WYoNhOMAHZqiOgAN7uOih7VnQ&cl=ffffff" /></a>
+<a href='https://clustrmaps.com/site/1ae0j'  title='Visit tracker'><img src='//clustrmaps.com/map_v2.png?cl=080808&w=300&t=tt&d=xE6teuzDm91acciPP_WYoNhOMAHZqiOgAN7uOih7VnQ&co=ffffff&ct=808080'/></a>
 </center>
