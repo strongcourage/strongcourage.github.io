@@ -28,6 +28,25 @@
   color: $green;
 }
 
+.site-nav {
+  float: right;
+  line-height: 50px;
+
+  .menu-icon {
+    display: none;
+  }
+
+  .page-link {
+    color: $text-color;
+    line-height: $base-line-height;
+
+    // Gaps between nav items, but not on the last one
+    &:not(:last-child) {
+      margin-right: 10px;
+    }
+  }
+
+}
 
 
 
