@@ -1,9 +1,9 @@
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1"> -->
 
-  <title>{{ site.title | escape }} {% if page.title %} - {{ page.title | escape }}{% else %}{% endif %}</title>
+  <!-- <title>{{ site.title | escape }} {% if page.title %} - {{ page.title | escape }}{% else %}{% endif %}</title> -->
     <div class="wrapper">
     {% if site.github_username %}
       {% include icon-github.html %}
@@ -14,7 +14,7 @@
     {% if site.linkedin_username %}
       {% include icon-linkedin.html %}
     {% endif %}
-    
+
   </div>
   <!-- <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}"> -->
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/main.css">
