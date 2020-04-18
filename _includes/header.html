@@ -1,0 +1,27 @@
+<header class="site-header" role="banner">
+
+  <div class="wrapper">
+    <a class="site-title" href="{{ "/" | relative_url}}">{{ site.title }}</a>
+    <br />
+    
+    <div class="wrapper">
+    <a class="page-link" href="/blog/">Blog</a>&nbsp;&nbsp;&nbsp;&nbsp;
+    <a class="page-link" href="/pentest/">Pentest</a>&nbsp;&nbsp;&nbsp;&nbsp;
+    <a class="page-link" href="/pubs/">Publications</a>&nbsp;&nbsp;&nbsp;&nbsp;
+    <a class="page-link" href="/whoami/">Whoami</a>&nbsp;&nbsp;&nbsp;&nbsp;
+    <a href = "mailto: nguyenmanhdung1710@gmail.com">@</a>&nbsp;&nbsp;
+    {% if site.github_username %}
+      {% include icon-github.html %}
+    {% endif %}
+    &nbsp;&nbsp;
+    {% if site.twitter_username %}
+      {% include icon-twitter.html %}
+    {% endif %}
+    &nbsp;&nbsp;
+    {% if site.linkedin_username %}
+      {% include icon-linkedin.html %}
+    {% endif %}
+  </div>
+  </div>
+
+</header>

@@ -10,7 +10,7 @@
 }
 
 .site-title {
-  line-height: 50px;
+  line-height: 56px;
   margin-bottom: 0;
   display: inline-block;
 
@@ -30,7 +30,7 @@
 
 .site-nav {
   float: right;
-  line-height: 50px;
+  line-height: 56px;
 
   .menu-icon {
     display: none;
@@ -42,7 +42,7 @@
 
     // Gaps between nav items, but not on the last one
     &:not(:last-child) {
-      margin-right: 10px;
+      margin-right: 20px;
     }
   }
 
@@ -102,7 +102,7 @@
 }
 
 .site-title {
-  font-size: 23px;
+  font-size: 25px;
 }
 
 .footer-heading {

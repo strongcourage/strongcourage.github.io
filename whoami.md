@@ -1,10 +1,10 @@
 ---
-layout: pagenotitle
+layout: page
 title: Whoami
 permalink: /whoami/
 ---
 
-## __Education__
+## Education
 *Nov, 2017 - now.* **PhD., Computer Science** \\
 <span style="color:grey">Université Grenoble Alpes, France \\
 Laboratory for Integration of Systems and Technology (CEA LIST)</span>
@@ -17,7 +17,7 @@ Diploma jointly accredited by École normale supérieure Cachan</span>
 <span style="color:grey">Hanoi University of Science and Technology, Vietnam \\
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
-## __Experience__
+## Experience
 *Aug, 2015 - Oct, 2017.* **Research Assistant** \\
 <span style="color:grey">TSUNAMi Research Lab, advised by Prof. Abhik Roychoudhury, National University of Singapore</span>
 
@@ -35,6 +35,7 @@ Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
 ## __Teaching__
 *Sep, 2019 - Jan, 2020.* **[M3101] Principes des systèmes d'exploitation**\\
-<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span> \\
+<span style="color:grey">TD & TP, 32h, IUT d'Orsay</span>
+
 *Jan, 2017 - May, 2017.* **[CS1010E] Programming Methodology**\\
 <span style="color:grey">TD, 20h, National University of Singapore</span>

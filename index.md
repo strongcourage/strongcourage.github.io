@@ -2,13 +2,13 @@
 # You don't need to edit this file, it's empty on purpose.
 # Edit theme's home layout instead if you wanna make some changes
 # See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
+layout: page
 ---
 
 Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.\\
 I aim to become a purple (red -- attacker + blue -- defender) security researcher.
 
-### __News__
+## News
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
 *Jun 18 - 19, 2020*. Participating in the cyber security conference [Hack in Paris](https://hackinparis.com/) 2020, France\\
 *Mar 01, 2020*. I officially start my OSCP journey with [PWK 2.0](https://www.offensive-security.com/pwk-oscp/). Try Harder! [[my blog]](/2020/03/01/oscp.html) [[my repo]](https://github.com/strongcourage/oscp)\\
