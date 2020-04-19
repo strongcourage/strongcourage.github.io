@@ -4,7 +4,7 @@ title: Publications
 permalink: /pubs/
 ---
 
-[[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao) [[DBLP]](https://dblp.uni-trier.de/pers/hd/n/Nguyen:Manh=Dung)
+[[Google Scholar]](https://scholar.google.fr/citations?user=PwFTpwMAAAAJ&hl=en&oi=ao) [[DBLP]](https://dblp.uni-trier.de/pers/hd/n/Nguyen:Manh=Dung) [[Research Gate]](https://www.researchgate.net/profile/Manh_Dung_Nguyen)
 
 * **Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities** [[paper]](https://arxiv.org/pdf/2002.10751.pdf)\\
 <span style="color:orange">Manh-Dung Nguyen</span>, Sébastien Bardin, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
