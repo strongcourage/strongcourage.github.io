@@ -45,8 +45,12 @@ HTB Access
 
 
 ### Kernel Exploits
+- <https://github.com/SecWiki/windows-kernel-exploits>
 
 ### General References
+- <https://guif.re/windowseop>
 - <http://www.fuzzysecurity.com/tutorials/16.html>
 - <https://github.com/phackt/pentest/tree/master/privesc>
 - <https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Windows%20-%20Privilege%20Escalation.md>
+- <https://lolbas-project.github.io/#>
+- <https://pentest.blog/windows-privilege-escalation-methods-for-pentesters/>
