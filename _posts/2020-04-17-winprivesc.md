@@ -97,12 +97,13 @@ meterpreter> run post/multi/recon/local_exploit_suggester
 
 ### Writeups
 
-- HTB - Devel: MS10-059 (https://github.com/SecWiki/windows-kernel-exploits/tree/master/MS10-059)
+- [MS10-059](https://github.com/SecWiki/windows-kernel-exploits/tree/master/MS10-059): [HTB - Devel](https://0xdf.gitlab.io/2019/03/05/htb-devel.html)
 
   ~~~
   > ms.exe $LHOST $LPORT
   ~~~
 
+- MS15-051: [HTB-Bastard](https://0xdf.gitlab.io/2019/03/12/htb-bastard.html)
 - [COMahawk](https://github.com/apt69/COMahawk)
 
 ### 2. Passwords and Port Forwarding
@@ -115,12 +116,18 @@ meterpreter> run post/multi/recon/local_exploit_suggester
 
 - <https://foxglovesecurity.com/2016/01/16/hot-potato/>
 
-#### Rotten Potato
+#### MS16-075 Rotten Potato
 
 #### Juicy Potato
 
 - <https://ohpe.it/juicy-potato/>
 - <https://ohpe.it/juicy-potato/CLSID/>
+
+### Writeups
+
+- [HTB-Jeeves](https://forum.hackthebox.eu/discussion/761/jeeves-writeup-by-onlyamedic): RottenPotato
+
+
 
 ### 5. getsystem
 
@@ -142,24 +149,47 @@ meterpreter> run post/multi/recon/local_exploit_suggester
 
 #### Unquoted Service Paths
 
+- [part 1](https://www.youtube.com/watch?v=G9yn3qNq7Vw), [part 2](https://www.youtube.com/watch?v=jfZ8FKTFNTE), [part 3](https://www.youtube.com/watch?v=RORaqh1DIco)
+
 ### 12. CVE-2019-1388
 
 ## Extra Resources ##
 
 - <https://sushant747.gitbooks.io/total-oscp-guide/privilege_escalation_windows.html>
+
 - <https://www.absolomb.com/2018-01-26-Windows-Privilege-Escalation-Guide/>
+
 - [https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Windows%20-%20Privilege%20Escalation.md](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology and Resources/Windows - Privilege Escalation.md)
+
 - <https://www.fuzzysecurity.com/tutorials/16.html>
+
 - <https://tryhackme.com/room/windowsprivescarena>
+
 - <https://guif.re/windowseop>
+
 - <https://github.com/phackt/pentest/tree/master/privesc>
+
 - <https://lolbas-project.github.io/#>
+
 - <https://pentest.blog/windows-privilege-escalation-methods-for-pentesters/>
+
 - <https://github.com/frizb/Windows-Privilege-Escalation>
+
 - <https://www.roguesecurity.in/2018/12/02/a-guide-for-windows-penetration-testing/>
+
 - LPE Workshop ([docs](https://github.com/sagishahar/lpeworkshop), [walkthrough](https://github.com/J3rryBl4nks/LPEWalkthrough))
 
-<!-- #### 2. Insecure Service Permissions
+- <https://vulndev.io/notes/2019/01/01/windows.html#general
+
+- https://medium.com/@arnavtripathy98/windows-privilege-escalation-basics-1b52c24216ed
+
+- https://github.com/frizb/Windows-Privilege-Escalation
+
+- https://github.com/dostoevskylabs/dostoevsky-pentest-notes/blob/master/chapter-4.md
+
+- https://github.com/vitalysim/Awesome-Hacking-Resources#privilege-escalation
+
+  <!-- #### 2. Insecure Service Permissions
 
 - Download: <https://xor.cat/2017/09/05/sysinternals-accesschk-accepteula/>
 
@@ -175,4 +205,24 @@ accesschk.exe -uwcqv "Authenticated Users" * /accepteula
 #### 3. Abusing Token Privileges
 
 <https://github.com/hatRiot/token-priv> -->
+
+
+
+
+
+## Bonus: Linux Privilege Escalation
+
+- First try `history` or some stupid passwords for a quick win
+
+### Resources
+
+- https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
+- https://insidetrust.blogspot.com/2011/04/quick-guide-to-linux-privilege.html
+- <https://payatu.com/guide-linux-privilege-escalation>
+- https://github.com/dostoevskylabs/dostoevsky-pentest-notes/blob/master/chapter-5.md
+- [https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Linux%20-%20Privilege%20Escalation.md](https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology and Resources/Linux - Privilege Escalation.md)
+- https://medium.com/@sushantkamble/windows-privilege-escalation-without-metasploit-9bad5fbb5666
+- https://github.com/frizb/Linux-Privilege-Escalation/blob/master/README.md
+- [Linux Kernel Exploits](https://github.com/lucyoa/kernel-exploits)
+- https://percussiveelbow.github.io/linux-privesc/
 
