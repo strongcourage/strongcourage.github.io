@@ -5,12 +5,18 @@
 layout: page
 ---
 
-Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.\\
-I aim to become a purple (red -- attacker + blue -- defender) security researcher.
+Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
+
+<span style="color:red">*I am actively looking for a permanent job after my PhD as security research engineer or pentester (ideally in Paris, France).*</span>
+Please contact me if you have any positions available and are interested. Thanks!
+
+<!-- I aim to become a purple (red -- attacker + blue -- defender) security researcher. -->
 
 ## News
+*Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
-*Jun 18 - 19, 2020*. Participating in the cyber security conference [Hack in Paris](https://hackinparis.com/) 2020, France\\
+*May 27, 2020*. Our paper on directed fuzzing for Use-After-Free bugs has been accepted to [RAID'20](https://raid2020.org/), Spain\\
+*May 01, 2020*. [Our talk](https://www.blackhat.com/us-20/briefings/schedule/index.html#about-directed-fuzzing-and-use-after-free-how-to-find-complex--silent-bugs-20835) has been accepted to the first virtual [Black Hat USA'20](https://www.blackhat.com/us-20/), US\\
 *Mar 01, 2020*. I officially start my OSCP journey with [PWK 2.0](https://www.offensive-security.com/pwk-oscp/). Try Harder! [[my blog]](/2020/03/01/oscp.html) [[my repo]](https://github.com/strongcourage/oscp)\\
 *Nov, 2019 - Feb, 2020*. I completed the 3-months course by rooting all 43/43 machines on the pentesting platform [Virtual Hacking Labs](https://www.virtualhackinglabs.com/) [[my blog]](/2020/02/17/vhl.html) \\
 *Oct 02 - 04, 2018*. Google Android NextGen patron of security researchers for participating in [Virus Bulletin 2019](https://www.virusbulletin.com/conference/vb2019/), UK [[my badge]](./images/vb_badge.jpeg) [[group photo]](./images/group_vb19.jpg) \\
