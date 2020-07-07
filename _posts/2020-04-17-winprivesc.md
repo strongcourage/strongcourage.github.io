@@ -123,11 +123,13 @@ meterpreter> run post/multi/recon/local_exploit_suggester
 - <https://ohpe.it/juicy-potato/>
 - <https://ohpe.it/juicy-potato/CLSID/>
 
+#### Rogue Potato
+
+- https://github.com/antonioCoco/RoguePotato
+
 ### Writeups
 
 - [HTB-Jeeves](https://forum.hackthebox.eu/discussion/761/jeeves-writeup-by-onlyamedic): RottenPotato
-
-
 
 ### 5. getsystem
 
@@ -212,7 +214,7 @@ accesschk.exe -uwcqv "Authenticated Users" * /accepteula
 
 ## Bonus: Linux Privilege Escalation
 
-- First try `history` or some stupid passwords for a quick win
+- First try `history`,`cat .bash_history` or some stupid passwords for a quick win
 
 ### Resources
 
@@ -225,4 +227,7 @@ accesschk.exe -uwcqv "Authenticated Users" * /accepteula
 - https://github.com/frizb/Linux-Privilege-Escalation/blob/master/README.md
 - [Linux Kernel Exploits](https://github.com/lucyoa/kernel-exploits)
 - https://percussiveelbow.github.io/linux-privesc/
+- https://blog.mzfr.me/linux-priv-esc
+
+- Wildcards: https://www.helpnetsecurity.com/2014/06/27/exploiting-wildcards-on-linux/, https://www.exploit-db.com/papers/33930
 

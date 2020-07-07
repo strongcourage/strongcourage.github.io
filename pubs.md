@@ -8,7 +8,7 @@ permalink: /pubs/
 
 ## Conferences
 
-* **Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities** [[paper]](https://arxiv.org/pdf/2002.10751.pdf)\\
+* **Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities** [[preprint]](https://arxiv.org/pdf/2002.10751.pdf)\\
 <span style="color:orange">Manh-Dung Nguyen</span>, Sébastien Bardin, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
 RAID 2020
 
@@ -21,6 +21,10 @@ Marcel Böhme, Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span
 CCS 2017
 
 ## Workshops & Talks
+* **About Directed Fuzzing and Use-After-Free: How to Find Complex & Silent Bugs?** \\
+<span style="color:orange">Manh-Dung Nguyen, Sébastien Bardin</span>, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
+Black Hat USA 2020
+
 * **Advanced Fuzzing Techniques for Scaling Vulnerability Detection** \\
 <span style="color:orange">Manh-Dung Nguyen</span> \\
 RESSI 2020, AFADL 2020 (Doctoral Symposium)
