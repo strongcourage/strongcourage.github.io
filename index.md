@@ -15,6 +15,7 @@ Please contact me if you have any positions available and are interested. Thanks
 ## News
 *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
+*Aug 06, 2020*. I'm happy to release our fuzzer [UAFuzz](https://github.com/strongcourage/uafuzz) and [UAF Fuzzing Benchmark](https://github.com/strongcourage/uafbench) \\
 *May 27, 2020*. Our paper on directed fuzzing for Use-After-Free bugs has been accepted to [**RAID'20**](https://raid2020.org/), Spain\\
 *May 01, 2020*. [Our talk](https://www.blackhat.com/us-20/briefings/schedule/index.html#about-directed-fuzzing-and-use-after-free-how-to-find-complex--silent-bugs-20835) has been accepted to the first virtual [**Black Hat USA'20**](https://www.blackhat.com/us-20/), US\\
 *Mar 01, 2020*. I officially start my OSCP journey with [PWK 2.0](https://www.offensive-security.com/pwk-oscp/). Try Harder! [[my blog]](/2020/03/01/oscp.html) [[my repo]](https://github.com/strongcourage/oscp)\\
