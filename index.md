@@ -5,7 +5,7 @@
 layout: page
 ---
 
-Bonjour! I am a PhD student advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I am currently a member of [BINSEC](https://binsec.github.io/) at CEA LIST. Previously, I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
+Bonjour! I am a research engineer at [Montimage](https://montimage.com/). Previously, I completed my PhD in the [BINSEC](https://binsec.github.io/) group at CEA LIST, advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
 
 <!-- <span style="color:red">*I am actively looking for a permanent job after my PhD as security research engineer or pentester in Red/Blue team (ideally in Paris, France).*</span>\\
 Please contact me if you have any positions available and are interested. Thanks! -->
@@ -13,7 +13,8 @@ Please contact me if you have any positions available and are interested. Thanks
 <!-- I aim to become a purple (red -- attacker + blue -- defender) security researcher. -->
 
 ## News
-*Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
+<!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
+*Feb 01, 2021*. I start working at [Montimage](https://montimage.com/) as a research engineer, France\\
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
 *Oct 25 - 30, 2020*. Participating in [REDOCS'20](https://gdr-securite.irisa.fr/redocs/redocs20/) to work with 4 other PhD students on [Automatic Exploit Generation](https://gdr-securite.irisa.fr/redocs/redocs20/sujet-facebook-redocs-2020/) of Facebook, France [[slides]](https://gdr-securite.irisa.fr/wp-content/uploads/Redocs20Facebook.pdf) [[group photo with masks]](./images/redocs_w_masks.jpg) [[group photo without masks]](./images/redocs_wo_masks.jpg)\\
 *Aug 06, 2020*. I'm happy to release our fuzzer [UAFuzz](https://github.com/strongcourage/uafuzz) and [UAF Fuzzing Benchmark](https://github.com/strongcourage/uafbench) \\
