@@ -14,7 +14,9 @@ Please contact me if you have any positions available and are interested. Thanks
 
 ## News
 <!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
+*Feb 06, 2021*. Finally I got the [OSCP certificate](https://www.youracclaim.com/badges/7a3158d7-de12-4d6e-a0a0-2e77bfefa0df) after passing a 24-hour practical exam \\
 *Feb 01, 2021*. I start working at [Montimage](https://montimage.com/) as a research engineer, France\\
+*Jan 01, 2021*. My [article](https://connect.ed-diamond.com/MISC/MISC-113/Tout-ce-que-vous-avez-toujours-voulu-savoir-sur-le-fuzzing-dirige-sans-jamais-oser-le-demander) has been published in the French magazine for IT security experts -- MISC N° 113\\
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
 *Oct 25 - 30, 2020*. Participating in [REDOCS'20](https://gdr-securite.irisa.fr/redocs/redocs20/) to work with 4 other PhD students on [Automatic Exploit Generation](https://gdr-securite.irisa.fr/redocs/redocs20/sujet-facebook-redocs-2020/) of Facebook, France [[slides]](https://gdr-securite.irisa.fr/wp-content/uploads/Redocs20Facebook.pdf) [[group photo with masks]](./images/redocs_w_masks.jpg) [[group photo without masks]](./images/redocs_wo_masks.jpg)\\
 *Aug 06, 2020*. I'm happy to release our fuzzer [UAFuzz](https://github.com/strongcourage/uafuzz) and [UAF Fuzzing Benchmark](https://github.com/strongcourage/uafbench) \\
