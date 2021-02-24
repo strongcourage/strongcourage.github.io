@@ -33,3 +33,5 @@ Please contact me if you have any positions available and are interested. Thanks
 *Dec 14, 2017*. Our paper on program repair using a reference implementation has been accepted to [**ICSE'18**](https://www.icse2018.org/)\\
 *Aug 03, 2017*. Our paper on directed greybox fuzzing has been accepted to [**CCS'17**](https://ccs2017.sigsac.org/)\\
 *Feb 19 - 20, 2017*. I participate in the workshop [Fuzz Testing for Finding Vulnerabilities](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/program-camp-fuzzing.html) by [SG-CRC'17](http://www.comp.nus.edu.sg/~tsunami/sg-crc17/), Singapore
+
+<a href="https://www.buymeacoffee.com/strongcourage" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 40px !important;width: 120px !important;" ></a>
