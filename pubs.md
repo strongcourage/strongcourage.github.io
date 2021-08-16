@@ -8,6 +8,10 @@ permalink: /pubs/
 
 ## Conferences
 
+* **Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing** \\
+Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span>, Quang-Trung Ta, Toby Murray, Benjamin I.P. Rubinstein\\
+ASE-NIER 2021
+
 * **Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities** [[preprint]](https://arxiv.org/pdf/2002.10751.pdf) [[project]](https://github.com/strongcourage/uafuzz)\\
 <span style="color:orange">Manh-Dung Nguyen</span>, Sébastien Bardin, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
 RAID 2020
