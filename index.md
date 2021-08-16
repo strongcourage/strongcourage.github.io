@@ -14,6 +14,7 @@ Please contact me if you have any positions available and are interested. Thanks
 
 ## News
 <!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
+*Aug 16, 2021*. Our paper "Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing" has been accepted to [**ASE'21 NIER**](https://conf.researchr.org/track/ase-2021/ase-2021-nier-track), Australia\\
 *Mar 30, 2021*. I successfully defended my PhD thesis \\
 *Feb 06, 2021*. Finally I got the [OSCP certificate](https://www.youracclaim.com/badges/7a3158d7-de12-4d6e-a0a0-2e77bfefa0df) after passing a 24-hour practical exam \\
 *Feb 01, 2021*. I start working at [Montimage](https://montimage.com/) as a research engineer, France\\
