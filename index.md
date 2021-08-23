@@ -7,7 +7,7 @@ layout: page
 
 Bonjour! I am a research engineer at [Montimage](https://montimage.com/). Previously, I completed my PhD in the [BINSEC](https://binsec.github.io/) group at CEA LIST, advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
 
-My certification path: OSCP (02/2021) -> CRTP (ongoing, 2021) -> CRTO (ongoing, 2021) -> CRTE (ongoing, 2021) -> OSEP (2022) -> OSWE (2022) -> OSED (2022).
+My redteam certification path: [OSCP](https://www.offensive-security.com/pwk-oscp/) (02/2021) -> [CRTP](https://www.pentesteracademy.com/activedirectorylab) (ongoing, 2021) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2021) -> [CRTE](https://www.pentesteracademy.com/redteamlab) (ongoing, 2021) -> [OSEP](https://www.offensive-security.com/pen300-osep/) (2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (2022) -> [OSED](https://www.offensive-security.com/exp301-osed/) (2022).
 
 <!-- <span style="color:red">*I am actively looking for a permanent job after my PhD as security research engineer or pentester in Red/Blue team (ideally in Paris, France).*</span>\\
 Please contact me if you have any positions available and are interested. Thanks! -->
