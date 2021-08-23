@@ -8,7 +8,7 @@ permalink: /pubs/
 
 ## Conferences
 
-* **Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing** \\
+* **Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing** [[paper]](https://thuanpv.github.io/publications/AFLTeam-ASE21-NIER.pdf) [[project]](https://github.com/MelbourneFuzzingHub/aflteam)\\
 Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span>, Quang-Trung Ta, Toby Murray, Benjamin I.P. Rubinstein\\
 ASE-NIER 2021
 
