@@ -8,9 +8,9 @@ permalink: /pubs/
 
 ## Conferences
 
-* **Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing** [[paper]](https://thuanpv.github.io/publications/AFLTeam-ASE21-NIER.pdf) [[project]](https://github.com/MelbourneFuzzingHub/aflteam)\\
+* **Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing** [[paper]](https://thuanpv.github.io/publications/AFLTeam-ASE21-NIER.pdf) [[project]](https://github.com/MelbourneFuzzingHub/aflteam) [[Thuan's talk]](https://www.youtube.com/watch?v=XaJVppiSFOM)\\
 Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span>, Quang-Trung Ta, Toby Murray, Benjamin I.P. Rubinstein\\
-ASE-NIER 2021
+ASE-NIER 2021, FuzzCon Europe 2021
 
 * **Binary-level Directed Fuzzing for Use-After-Free Vulnerabilities** [[preprint]](https://arxiv.org/pdf/2002.10751.pdf) [[project]](https://github.com/strongcourage/uafuzz)\\
 <span style="color:orange">Manh-Dung Nguyen</span>, Sébastien Bardin, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
@@ -20,7 +20,7 @@ RAID 2020
 Sergey Mechtaev\*, <span style="color:orange">Manh-Dung Nguyen</span>\*, Yannic Noller, Lars Grunske and Abhik Roychoudhury\\
 ICSE 2018 (\*joint first authors)
 
-* **Directed Greybox Fuzzing** [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[slides]](https://slideshare.net/mboehme/aflgo-directed-greybox-fuzzing) [[artifact]](https://github.com/aflgo/aflgo) [[talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) [[my blog]](http://strongcourage.github.io/2019/06/20/aflgo.html) \\
+* **Directed Greybox Fuzzing** [[paper]]({{site.url}}/pubs/ccs17-dgf.pdf) [[slides]](https://slideshare.net/mboehme/aflgo-directed-greybox-fuzzing) [[artifact]](https://github.com/aflgo/aflgo) [[Abhik's talk]](https://www.youtube.com/watch?v=jiECNix0HuQ) [[my blog]](http://strongcourage.github.io/2019/06/20/aflgo.html) \\
 Marcel Böhme, Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span> and Abhik Roychoudhury \\
 CCS 2017
 
