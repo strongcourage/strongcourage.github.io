@@ -25,7 +25,7 @@ Marcel Böhme, Van-Thuan Pham, <span style="color:orange">Manh-Dung Nguyen</span
 CCS 2017
 
 ## Workshops & Talks
-* **About Directed Fuzzing and Use-After-Free: How to Find Complex & Silent Bugs?** [[slides]](https://www.blackhat.com/us-20/briefings/schedule/#about-directed-fuzzing-and-use-after-free-how-to-find-complex--silent-bugs-20835) \\
+* **About Directed Fuzzing and Use-After-Free: How to Find Complex & Silent Bugs?** [[slides]](https://www.blackhat.com/us-20/briefings/schedule/#about-directed-fuzzing-and-use-after-free-how-to-find-complex--silent-bugs-20835) [[talk]](https://www.youtube.com/watch?v=S2IZUCegap0) \\
 <span style="color:orange">Manh-Dung Nguyen, Sébastien Bardin</span>, Richard Bonichon, Roland Groz, Matthieu Lemerre\\
 Black Hat USA 2020
 
