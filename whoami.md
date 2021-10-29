@@ -5,7 +5,7 @@ permalink: /whoami/
 ---
 
 ## Education
-*Nov, 2017 - now.* **PhD., Computer Science** \\
+*Nov, 2017 - Jan, 2021.* **PhD., Computer Science** \\
 <span style="color:grey">Université Grenoble Alpes, France \\
 Laboratory for Integration of Systems and Technology (CEA LIST)</span>
 
@@ -18,6 +18,9 @@ Diploma jointly accredited by École normale supérieure Cachan</span>
 Addendum to the diploma engineering from Université Grenoble Alpes</span>
 
 ## Experience
+*Feb, 2021 - now.* **Research Engineer** \\
+<span style="color:grey">Montimage, France</span>
+
 *Aug, 2015 - Oct, 2017.* **Research Assistant** \\
 <span style="color:grey">TSUNAMi Research Lab, advised by Prof. Abhik Roychoudhury, National University of Singapore</span>
 
