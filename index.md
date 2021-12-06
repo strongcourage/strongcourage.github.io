@@ -7,7 +7,7 @@ layout: page
 
 Bonjour! I am a research engineer at [Montimage](https://montimage.com/). Previously, I completed my PhD in the [BINSEC](https://binsec.github.io/) group at CEA LIST, advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
 
-My redteam certification path: [OSCP](https://www.offensive-security.com/pwk-oscp/) (certified, 02/2021) -> [CRTP](https://www.pentesteracademy.com/activedirectorylab) (ongoing, 2021) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2021) -> [CRTE](https://www.pentesteracademy.com/redteamlab) (ongoing, 2021) -> [OSEP](https://www.offensive-security.com/pen300-osep/) (2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (?) -> [OSED](https://www.offensive-security.com/exp301-osed/) (?).
+My redteam certification path: [OSCP](https://www.offensive-security.com/pwk-oscp/) (certified, 02/2021) -> [CRTP](https://www.pentesteracademy.com/activedirectorylab) (certified, 12/2021) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2021) -> [CRTE](https://www.pentesteracademy.com/redteamlab) (ongoing, 2021) -> [OSEP](https://www.offensive-security.com/pen300-osep/) (2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (?) -> [OSED](https://www.offensive-security.com/exp301-osed/) (?).
 
 <!-- <span style="color:red">*I am actively looking for a permanent job after my PhD as security research engineer or pentester in Red/Blue team (ideally in Paris, France).*</span>\\
 Please contact me if you have any positions available and are interested. Thanks! -->
@@ -15,6 +15,7 @@ Please contact me if you have any positions available and are interested. Thanks
 <!-- I aim to become a purple (red -- attacker + blue -- defender) security researcher. -->
 
 ## News
+<!-- *Dec 05, 2021*. I got the CRTP certificate after passing a 24-hour practical exam on Active Directory\\ -->
 <!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
 *Sep 01, 2021*. Our talk on parallel fuzzing in a dynamic and directed manner has been accepted to [FuzzCon Europe'21](https://www.fuzzcon.eu/2021/)\\
 *Aug 16, 2021*. Our paper "Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing" has been accepted to [**ASE'21 NIER**](https://conf.researchr.org/track/ase-2021/ase-2021-nier-track), Australia\\
