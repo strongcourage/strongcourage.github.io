@@ -15,6 +15,7 @@ Please contact me if you have any positions available and are interested. Thanks
 <!-- I aim to become a purple (red -- attacker + blue -- defender) security researcher. -->
 
 ## News
+*Jan 06, 2022*. I got the [CRTE certificate](https://www.pentesteracademy.com/redteamlab) after passing a 48-hour practical exam on advanced Active Directory\\
 *Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory\\
 <!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
 *Sep 01, 2021*. Our talk on parallel fuzzing in a dynamic and directed manner has been accepted to [FuzzCon Europe'21](https://www.fuzzcon.eu/2021/)\\
