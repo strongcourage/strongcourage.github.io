@@ -5,7 +5,9 @@
 layout: page
 ---
 
-Bonjour! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects (e.g., [INSPIRE-5GPLUS](https://www.inspire-5gplus.eu/), [MOSAICO](https://www.mosaico-project.org/), [SPATIAL](https://spatial-h2020.eu/), [PRECINCT](https://www.precinct.info)). Previously, I completed my PhD in the [BINSEC](https://binsec.github.io/) group at CEA LIST, advised by Sébastien Bardin, Matthieu Lemerre (CEA LIST), Richard Bonichon (Tweag I/O) and Prof. Roland Groz (Université Grenoble Alpes). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing.
+Bonjour! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects. Previously, I completed my PhD on fuzzing in the [BINSEC](https://binsec.github.io/) group at CEA LIST. I'm a red teaming & offensive security enthusiast and a self-taught pentester/bug bounty hunter.
+
+<!-- (e.g., [INSPIRE-5GPLUS](https://www.inspire-5gplus.eu/), [MOSAICO](https://www.mosaico-project.org/), [SPATIAL](https://spatial-h2020.eu/), [PRECINCT](https://www.precinct.info)). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing. -->
 
 My redteam certification path: [**OSCP**](https://www.offensive-security.com/pwk-oscp/) (certified, 02/2021) -> [**CRTP**](https://www.pentesteracademy.com/activedirectorylab) (certified, 12/2021) -> [**CRTE**](https://www.pentesteracademy.com/redteamlab) (certified, 01/2022) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2022) -> [PACES](https://www.pentesteracademy.com/gcb) (ongoing, 2022) -> [Burp Suite Certified Practitioner](https://portswigger.net/web-security/certification) (2022) -> [OSEP](https://www.offensive-security.com/pen300-osep/) (2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (2022) -> [OSED](https://www.offensive-security.com/exp301-osed/) (?) -> [CISSP](https://www.isc2.org/Certifications/CISSP#) (the last one I promise :-P)
 
@@ -15,7 +17,8 @@ Please contact me if you have any positions available and are interested. Thanks
 <!-- [CARTP](https://bootcamps.pentesteracademy.com/course/ad-azure-jan-22) (2022) -->
 
 ## News
-*Feb 02, 2022*. I'm thrilled to become a [Synack Red Team](https://www.synack.com/red-team/) member, hope it will help me start my bug bounty journey and I will find some cool bugs in the future\\
+*Feb 02, 2022*. I'm thrilled to become a [Synack Red Team](https://www.synack.com/red-team/) member, hope I will find some cool bugs in the future\\
+*Jan 31, 2022*. I joined the platform [BugBountyHunter](https://www.bugbountyhunter.com) to learn, practice and start my bug bounty journey\\
 *Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory\\
 *Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory\\
 <!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
