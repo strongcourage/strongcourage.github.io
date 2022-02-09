@@ -5,7 +5,7 @@
 layout: page
 ---
 
-Bonjour! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects. Previously, I completed my PhD on fuzzing in the [BINSEC](https://binsec.github.io/) group at CEA LIST. I'm a red teaming & offensive security enthusiast and a self-taught pentester/bug bounty hunter.
+Hello! Bonjour! Xin chào! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects. Previously, I completed my PhD on fuzzing in the [BINSEC](https://binsec.github.io/) group at CEA LIST. I'm a red teaming & offensive security enthusiast and a self-taught pentester/bug bounty hunter. I'm an Admin/Mod of unofficial InfoSec discord channels, such as [PentesterAcademy](https://discord.gg/TGyHW3ejAC) (~1K members) and [PwnTillDawn](https://discord.gg/cXSEUK26qP) (~100 members), please join!
 
 <!-- (e.g., [INSPIRE-5GPLUS](https://www.inspire-5gplus.eu/), [MOSAICO](https://www.mosaico-project.org/), [SPATIAL](https://spatial-h2020.eu/), [PRECINCT](https://www.precinct.info)). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing. -->
 
