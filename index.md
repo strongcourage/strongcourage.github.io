@@ -5,7 +5,9 @@
 layout: page
 ---
 
-Hello! Bonjour! Xin chào! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects. Previously, I completed my PhD on fuzzing in the [BINSEC](https://binsec.github.io/) group at CEA LIST. I'm a red teaming & offensive security enthusiast and a self-taught pentester/bug bounty hunter. I'm an Admin/Mod of unofficial InfoSec discord channels, such as [PentesterAcademy](https://discord.gg/TGyHW3ejAC) (~1K members) and [PwnTillDawn](https://discord.gg/cXSEUK26qP) (~100 members), please join!
+Hello! Bonjour! Xin chào! I am a research engineer at [Montimage](https://montimage.com/) to contribute to various European research projects. Previously, I completed my PhD on fuzzing in the [BINSEC](https://binsec.github.io/) group at CEA LIST. I'm a red teaming & offensive security enthusiast and a self-taught pentester/bug bounty hunter. I'm an Admin/Mod of unofficial InfoSec discord channels, such as [PentesterAcademy](https://discord.gg/TGyHW3ejAC) (~1K members) and [PwnTillDawn](https://discord.gg/cXSEUK26qP) (~100 members), please join! 
+
+I'm always open for discussion or collabration, via email or discord <span style="color:orange">strongcourage#2551</span>.
 
 <!-- (e.g., [INSPIRE-5GPLUS](https://www.inspire-5gplus.eu/), [MOSAICO](https://www.mosaico-project.org/), [SPATIAL](https://spatial-h2020.eu/), [PRECINCT](https://www.precinct.info)). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing. -->
 
@@ -21,7 +23,7 @@ Please contact me if you have any positions available and are interested. Thanks
 *Jan 31, 2022*. I joined the platform [BugBountyHunter](https://www.bugbountyhunter.com) to learn, practice and start my bug bounty journey\\
 *Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory\\
 *Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory\\
-<!-- *Feb 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\ -->
+*Nov 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
 *Sep 01, 2021*. Our talk on parallel fuzzing in a dynamic and directed manner has been accepted to [FuzzCon Europe'21](https://www.fuzzcon.eu/2021/)\\
 *Aug 16, 2021*. Our paper "Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing" has been accepted to [**ASE'21 NIER**](https://conf.researchr.org/track/ase-2021/ase-2021-nier-track), Australia\\
 *Mar 30, 2021*. I successfully defended my PhD thesis \\
