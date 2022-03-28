@@ -22,7 +22,7 @@ Please contact me if you have any positions available and are interested. Thanks
 
 ## News
 *Feb 02, 2022*. I'm thrilled to become a [Synack Red Team](https://www.synack.com/red-team/) member, hope I will find some cool bugs in the future\\
-*Jan 31, 2022*. I joined the platform [BugBountyHunter](https://www.bugbountyhunter.com) to learn, practice and start my bug bounty journey [[my hunter profile]](https://www.bugbountyhunter.com/hunter/strongcourage))\\
+*Jan 31, 2022*. I joined the platform [BugBountyHunter](https://www.bugbountyhunter.com) to learn, practice and start my bug bounty journey [[my hunter profile]](https://www.bugbountyhunter.com/hunter/strongcourage)\\
 *Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory\\
 *Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory\\
 *Nov 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
