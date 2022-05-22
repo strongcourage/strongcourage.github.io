@@ -11,7 +11,7 @@ Hello! Bonjour! Xin chào! I am a **research engineer** at [Montimage](https://m
 
 <!-- (e.g., [INSPIRE-5GPLUS](https://www.inspire-5gplus.eu/), [MOSAICO](https://www.mosaico-project.org/), [SPATIAL](https://spatial-h2020.eu/), [PRECINCT](https://www.precinct.info)). I was involved in [TSUNAMi](https://www.comp.nus.edu.sg/~tsunami/) under the supervision of Prof. Abhik Roychoudhury at National University of Singapore. My research interests lie in pentesting in general and software vulnerabilities detection like fuzzing. -->
 
-My redteam/pentesting certification path: [**OSCP**](https://www.offensive-security.com/pwk-oscp/) (certified, 02/2021) -> [**CRTP**](https://www.pentesteracademy.com/activedirectorylab) (certified, 12/2021) -> [**CRTE**](https://www.pentesteracademy.com/redteamlab) (certified, 01/2022) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2022) -> [PACES](https://www.pentesteracademy.com/gcb) (ongoing, 2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (2022).
+My redteam/pentesting certification path: [**OSCP**](https://www.offensive-security.com/pwk-oscp/) (certified, 02/2021) -> [**CRTP**](https://www.pentesteracademy.com/activedirectorylab) (certified, 12/2021) -> [**CRTE**](https://www.pentesteracademy.com/redteamlab) (certified, 01/2022) -> [**PACES**](https://www.pentesteracademy.com/gcb) (certified, 05/2022) -> [CRTO](https://www.zeropointsecurity.co.uk/red-team-ops/overview) (ongoing, 2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (2022).
 
 <!-- -> [Burp Suite Certified Practitioner](https://portswigger.net/web-security/certification) (2022) -> [OSEP](https://www.offensive-security.com/pen300-osep/) (2022) -> [OSWE](https://www.offensive-security.com/awae-oswe/) (2022) -> [OSED](https://www.offensive-security.com/exp301-osed/) (?) -> [CISSP](https://www.isc2.org/Certifications/CISSP#) (the last one I promise :-P) -->
 
@@ -21,15 +21,16 @@ Please contact me if you have any positions available and are interested. Thanks
 <!-- [CARTP](https://bootcamps.pentesteracademy.com/course/ad-azure-jan-22) (2022) -->
 
 ## News
+*May 22, 2022*. I got the [PACES certificate](https://www.credential.net/c5bd4a72-f568-4f26-8ed0-a0b17975473c) after passing a 48-hour practical exam on both advanced attack and defense of Active Directory with a detailed report\\
 *Feb 02, 2022*. I'm thrilled to become a [Synack Red Team](https://www.synack.com/red-team/) member, hope I will find some cool bugs in the future\\
 *Jan 31, 2022*. I joined the platform [BugBountyHunter](https://www.bugbountyhunter.com) to learn, practice and start my bug bounty journey [[my hunter profile]](https://www.bugbountyhunter.com/hunter/strongcourage)\\
-*Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory\\
-*Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory\\
+*Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory with a detailed report\\
+*Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory with a detailed report\\
 *Nov 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
 *Sep 01, 2021*. Our talk on parallel fuzzing in a dynamic and directed manner has been accepted to [FuzzCon Europe'21](https://www.fuzzcon.eu/2021/)\\
 *Aug 16, 2021*. Our paper "Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing" has been accepted to [**ASE'21 NIER**](https://conf.researchr.org/track/ase-2021/ase-2021-nier-track), Australia\\
 *Mar 30, 2021*. I successfully defended my PhD thesis \\
-*Feb 06, 2021*. Finally I got the [OSCP certificate](https://www.youracclaim.com/badges/7a3158d7-de12-4d6e-a0a0-2e77bfefa0df) after passing a 24-hour practical exam \\
+*Feb 06, 2021*. Finally I got the [OSCP certificate](https://www.youracclaim.com/badges/7a3158d7-de12-4d6e-a0a0-2e77bfefa0df) after passing a 24-hour practical exam with a detailed report\\
 *Feb 01, 2021*. I start working at [Montimage](https://montimage.com/) as a research engineer, France\\
 *Jan 01, 2021*. My [article](https://connect.ed-diamond.com/MISC/MISC-113/Tout-ce-que-vous-avez-toujours-voulu-savoir-sur-le-fuzzing-dirige-sans-jamais-oser-le-demander) has been published in the French magazine for IT security experts -- MISC N° 113\\
 *Dec 16 - 18, 2020*. Participating in [RESSI'20](https://ressi2020.sciencesconf.org/) to present my doctoral work, France\\
