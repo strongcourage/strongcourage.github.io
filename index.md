@@ -27,6 +27,7 @@ Please contact me if you have any positions available and are interested. Thanks
 *Jan 07, 2022*. I got the [CRTE certificate](https://www.credential.net/88022daf-694c-45f7-b31a-aea0708df918#gs.llay2w) after passing a 48-hour practical exam on advanced Active Directory with a detailed report\\
 *Dec 05, 2021*. I got the [CRTP certificate](https://www.credential.net/90a3697c-8fce-4540-ab02-d89202a3a0ed#gs.ivq0hw) after passing a 24-hour practical exam on Active Directory with a detailed report\\
 *Nov 18 - 19, 2021*. Participating in the cyber security conference [Hack in Paris'21](https://hackinparis.com/), France\\
+*Oct 17, 2021*. I decided to share [my writeups](https://drive.google.com/drive/folders/17KUupo8dF8lPJqUzjObIqQLup1h_py9t?usp=sharing) of 50+ machines on Offensive Security's Proving Grounds (please send a request), strongly recommended for OSCP preparation\\
 *Sep 01, 2021*. Our talk on parallel fuzzing in a dynamic and directed manner has been accepted to [FuzzCon Europe'21](https://www.fuzzcon.eu/2021/)\\
 *Aug 16, 2021*. Our paper "Towards Systematic and Dynamic Task Allocation for Collaborative Parallel Fuzzing" has been accepted to [**ASE'21 NIER**](https://conf.researchr.org/track/ase-2021/ase-2021-nier-track), Australia\\
 *Mar 30, 2021*. I successfully defended my PhD thesis \\
