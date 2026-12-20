@@ -5,6 +5,8 @@ on:
     types: [repository] # Triggers on new repo creation from template
   push:
     branches: [master]
+  schedule:
+    - cron: "0 * * * *" # Hourly: pull Notion edits and redeploy (UTC, may start a few minutes late)
   workflow_dispatch:
 
 permissions:
