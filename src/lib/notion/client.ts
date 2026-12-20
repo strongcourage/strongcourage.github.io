@@ -2558,6 +2558,24 @@ async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 	return post;
 }
 
+// Readable label for an inline link preview: "owner/repo" (or
+// "owner/repo#123") for GitHub URLs, the URL without its scheme otherwise.
+function linkPreviewLabel(url: string): string {
+	try {
+		const u = new URL(url);
+		if (u.hostname === "github.com") {
+			const [owner, repo, kind, num] = u.pathname.split("/").filter(Boolean);
+			if (owner && repo && (kind === "issues" || kind === "pull") && num) {
+				return `${owner}/${repo}#${num}`;
+			}
+			if (owner && repo && !kind) return `${owner}/${repo}`;
+		}
+		return url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+	} catch {
+		return url;
+	}
+}
+
 export async function _buildRichText(richTextObject: responses.RichTextObject): Promise<RichText> {
 	const annotation: Annotation = {
 		Bold: richTextObject.annotations.bold,
@@ -2654,9 +2672,19 @@ export async function _buildRichText(richTextObject: responses.RichTextObject): 
 			if (emojiUrl) {
 				await ensureIconDownloaded(emojiUrl, "custom emoji");
 			}
+		} else if (richTextObject.mention.type === "link_preview") {
+			// Inline link previews (e.g. a pasted GitHub URL) have no renderer of
+			// their own; show them as a plain link so they don't render as empty.
+			const url = richTextObject.href || richTextObject.plain_text;
+			if (url) {
+				richText.Text = { Content: linkPreviewLabel(url), Link: { Url: url } };
+				richText.Href = url;
+			}
 		}
 
-		richText.Mention = mention;
+		// A link preview rendered as plain text above must not stay a mention:
+		// mentions are never wrapped in an anchor.
+		if (!(mention.Type === "link_preview" && richText.Text)) richText.Mention = mention;
 	}
 
 	return richText;
