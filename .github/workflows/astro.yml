@@ -3,10 +3,14 @@ name: Deploy to GitHub Pages
 on:
   create:
     types: [repository] # Triggers on new repo creation from template
-  push:
-    branches: [master]
-  schedule:
-    - cron: "0 * * * *" # Hourly: pull Notion edits and redeploy (UTC, may start a few minutes late)
+  # push/schedule triggers are off: Actions minutes are billed for this private
+  # repo, so deploys go through `npm run deploy` (scripts/deploy.sh) instead.
+  # To go back to CI deploys, re-add:
+  #   push:
+  #     branches: [master]
+  #   schedule:
+  #     - cron: "0 * * * *"
+  # and set Settings -> Pages -> Source to GitHub Actions.
   workflow_dispatch:
 
 permissions:
