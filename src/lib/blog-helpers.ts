@@ -381,7 +381,9 @@ export const buildURLToHTMLMap = async (urls: URL[]): Promise<{ [key: string]: s
 						}
 					} finally {
 						// Cancel the rest of the stream to save bandwidth
-						reader.cancel();
+						// Not awaited, so swallow its rejection (an aborted/terminated stream would
+						// otherwise surface as an unhandled rejection and crash the build).
+						reader.cancel().catch(() => {});
 					}
 
 					return html;

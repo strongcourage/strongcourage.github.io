@@ -36,7 +36,7 @@ export const GET = async () => {
 		collectionNames
 			.map((collectionName) => {
 				const slugifiedName = slugify(collectionName);
-				const path = getPostLink(`collections/${slugifiedName}`, true);
+				const path = getPostLink(slugifiedName, true);
 				const url = new URL(path, import.meta.env.SITE).toString();
 				return `<url><loc>${url}</loc></url>`;
 			})

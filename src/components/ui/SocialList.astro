@@ -28,6 +28,16 @@ const mapSocialLinks = (socialLinksObject: { [key: string]: string }): SocialLin
 };
 
 const socialLinks = mapSocialLinks(SOCIALS);
+
+// "header": compact icon row shown next to RSS/search/theme in the site header.
+// "print": only the plain-text list, shown when printing (used in the footer).
+// "full": original "Find me on" block.
+interface Props {
+	variant?: "full" | "header" | "print";
+	class?: string;
+	withToast?: boolean;
+}
+const { variant = "full", class: className = "", withToast = true } = Astro.props;
 ---
 
 <script>
@@ -60,7 +70,56 @@ const socialLinks = mapSocialLinks(SOCIALS);
 	});
 </script>
 
-{socialLinks && socialLinks.length > 0 && (
+{variant === "header" && socialLinks.length > 0 && (
+	<>
+		<ul class:list={["items-center print:hidden", className || "flex"]}>
+			{socialLinks.map(({ link, name, friendlyName, isWebmention }) => (
+				<li class="flex">
+					<a
+						class={`hover:text-accent flex h-10 w-8 items-center justify-center sm:w-10 ${friendlyName === "Email" ? "email-link" : ""}`}
+						href={friendlyName === "Email" ? "#" : link}
+						data-email={friendlyName === "Email" ? link : undefined}
+						target={friendlyName === "Email" ? undefined : "_blank"}
+						rel={`noopener noreferrer ${isWebmention ? "me authn" : ""}`}
+						aria-label={friendlyName}
+						title={friendlyName === "Email" ? "Copy email address" : friendlyName}
+					>
+						<Icon
+							class="h-6 w-6 transition-colors duration-150 ease-out sm:h-7 sm:w-7"
+							name={name}
+							aria-hidden="true"
+							focusable="false"
+						/>
+					</a>
+				</li>
+			))}
+		</ul>
+		{withToast && <div
+			id="toast"
+			class="pointer-events-none fixed bottom-8 left-1/2 z-50 -translate-x-1/2 transform rounded-sm bg-gray-800 px-4 py-2 text-center text-white opacity-0 transition-opacity duration-300"
+		>
+			Email copied to clipboard
+		</div>}
+	</>
+)}
+
+{variant === "print" && socialLinks.length > 0 && (
+	<div class="hidden print:block print:w-full">
+		<hr class="mb-4" />
+		<p class="text-left font-bold">Find me on:</p>
+		<ul>
+			{socialLinks.map(({ link, friendlyName }) => (
+				<li class="flex">
+					<p class="text-left">
+						{friendlyName}: {link}
+					</p>
+				</li>
+			))}
+		</ul>
+	</div>
+)}
+
+{variant === "full" && socialLinks && socialLinks.length > 0 && (
 	<>
 		<div class="flex flex-wrap items-center gap-x-4 print:hidden">
 			<p>Find me on</p>

@@ -396,12 +396,24 @@ export async function getAllEntries(): Promise<Post[]> {
 		),
 		filter: {
 			and: [
-				{
-					property: "Published",
-					checkbox: {
-						equals: true,
-					},
-				},
+				// Local preview only: INCLUDE_DRAFTS_COLLECTION=Posts also pulls unpublished
+				// entries of that collection so drafts can be reviewed before publishing.
+				process.env.INCLUDE_DRAFTS_COLLECTION
+					? {
+							or: [
+								{ property: "Published", checkbox: { equals: true } },
+								{
+									property: "Collection",
+									select: { equals: process.env.INCLUDE_DRAFTS_COLLECTION },
+								},
+							],
+						}
+					: {
+							property: "Published",
+							checkbox: {
+								equals: true,
+							},
+						},
 				{
 					property: "Publish Date",
 					formula: {

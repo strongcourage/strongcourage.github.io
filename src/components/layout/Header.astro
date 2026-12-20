@@ -1,4 +1,5 @@
 ---
+import SocialList from "@/components/ui/SocialList.astro";
 import { Image } from "astro:assets";
 import Search from "@/components/ui/Search.astro";
 import { getMenu } from "@/utils";
@@ -92,9 +93,11 @@ const rssFeedUrl = new URL(getNavLink("/rss.xml"), Astro.site).toString();
 					{link.title}
 				</a>
 			))}
+			<SocialList variant="header" class="flex px-2 sm:hidden" withToast={false} />
 		</nav>
 	</div>
-	<div class="flex flex-row print:hidden">
+	<div class="flex flex-row items-center print:hidden">
+		<SocialList variant="header" class="hidden sm:flex" />
 		<div class="hover:text-accent h-10 w-10 cursor-pointer items-center justify-center rounded-md p-1.5">
 			<a href={rss_path} aria-label="Subscribe via RSS" data-rss-feed-url={rssFeedUrl}>
 				<Icon

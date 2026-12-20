@@ -119,6 +119,7 @@
 	socials: {
 		email: "mailto:nguyenmanhdung1710@gmail.com",
 		github: "https://github.com/strongcourage",
+		linkedin: "https://www.linkedin.com/in/strongcourage/",
 		googlescholar: "",
 		semanticscholar: "",
 		dblp: "",
@@ -133,7 +134,7 @@
 		kofi: "",
 		"buy-me-a-coffee": "",
 		// This link is for forked repo you'll end up having. Feel free to change it to your needs.
-		"this-github-repo": "https://github.com/strongcourage/strongcourage.github.io",
+		"this-github-repo": "",
 	},
 
 	// === Analytics Tracking ===
@@ -305,13 +306,13 @@
 		// This functionality was previously controlled by a key named 'references'.
 		"interlinked-content": {
 			// If true, displays a list of links to other pages on your site that are mentioned in the current page.
-			"site-links-in-page": true,
+			"site-links-in-page": false,
 			// If true, displays a list of external websites linked from the current page.
-			"external-links-in-page": true,
+			"external-links-in-page": false,
 			// If true, displays a list of media files (images, videos, audio) embedded in the current page.
-			"media-and-file-links-in-this-page": true,
+			"media-and-file-links-in-this-page": false,
 			// If true, displays a list of "backlinks" - other pages on your site that link to the current page.
-			"links-to-this-page": true,
+			"links-to-this-page": false,
 			// NOTE: The 'popovers' feature is now enabled by default and its configuration key has been removed.
 		},
 
@@ -375,5 +376,8 @@
 	// Create redirects for old URLs to new URLs. Useful for SEO when migrating content.
 	// Format: "/old-path": "/new-path"
 	// Example: "/my-old-post.html": "/posts/my-new-post-slug/"
-	redirects: {},
+	redirects: {
+		"/collections/personal-notes/": "/posts/",
+		"/personal-notes/": "/posts/",
+	},
 }

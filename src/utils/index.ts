@@ -75,7 +75,7 @@ export async function getMenu(): Promise<
 	const collections = await getCollections();
 	const collectionLinks = collections!.map((name) => ({
 		title: name,
-		path: withTrailingSlash(getNavLink("/collections/" + slugify(name))),
+		path: withTrailingSlash(getNavLink("/" + slugify(name))),
 	}));
 
 	const rankedPages = pages

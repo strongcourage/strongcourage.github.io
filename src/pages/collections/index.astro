@@ -20,7 +20,7 @@ const collections = await getCollectionsWDesc();
 				<div>
 					<a
 						class="site-page-link inline-block"
-						href={getNavLink("/collections/" + slugify(name) + "/")}
+						href={getNavLink("/" + slugify(name) + "/")}
 						title={`View posts within collection: ${name}`}
 						data-astro-prefetch
 						aria-label={`View posts within collection: ${name}`}

@@ -421,7 +421,7 @@ function buildMenuLinks(pages: Post[], posts: Post[]): MenuLink[] {
 		.sort((a, b) => a.localeCompare(b))
 		.map((collection) => ({
 			title: collection,
-			path: `/collections/${slugify(collection)}/`,
+			path: `/${slugify(collection)}/`,
 		}));
 
 	return [...pageLinks, ...collectionLinks];

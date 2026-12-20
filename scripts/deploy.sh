@@ -13,6 +13,8 @@ REMOTE=$(git remote get-url origin)
 # When launched via `npm run deploy` from an older Node, the parent npm leaks
 # its node path into the env; drop it so the nvm-selected Node is used.
 unset NODE npm_node_execpath npm_execpath
+# Never publish drafts: the draft-preview flag is for local builds only.
+unset INCLUDE_DRAFTS_COLLECTION
 if [ -s "$HOME/.nvm/nvm.sh" ]; then
   # shellcheck disable=SC1091
   . "$HOME/.nvm/nvm.sh"

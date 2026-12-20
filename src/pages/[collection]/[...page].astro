@@ -34,7 +34,8 @@ export const getStaticPaths = (async ({ paginate }) => {
 
 	const allTagsWithCounts = await getAllTagsWithCounts();
 
-	return collections!.flatMap((collection) => {
+	// A collection slugged "posts" is served by the built-in /posts/ listing instead.
+	return collections!.filter((collection) => slugify(collection.name) !== "posts").flatMap((collection) => {
 		let collectionPosts = posts.filter((post) => post.Collection === collection.name);
 		collectionPosts.sort((a, b) => (a.Pinned === b.Pinned ? 0 : a.Pinned ? -1 : 1));
 		const uniqueTags = getUniqueTags(collectionPosts);
@@ -129,8 +130,6 @@ const paginationProps = {
 
 <>
 	<PageLayout meta={meta}>
-		<h1 class="title mb-6">{collection}</h1>
-		{description && <q class="-mt-3 mb-6 block italic">{description}</q>}
 		<div class="listing-grid">
 			<section aria-label="Blog post list" class="col-span-3 print:col-span-full">
 				{FULL_PREVIEW_COLLECTIONS.includes(collection) ? (
@@ -218,7 +217,7 @@ const paginationProps = {
 			>
 				<Icon name={"to-top"} class="h-6 w-6" aria-label="Go Back to Top" stroke-linecap="round" />
 			</button>
-			<script src="../../../scripts/to-top-btn.ts" />
+			<script src="../../scripts/to-top-btn.ts" />
 		</>
 	)}
 </>

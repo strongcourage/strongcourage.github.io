@@ -67,7 +67,7 @@ export const GET = async () => {
 
 	const collectionItems: GotoItem[] = collections!.map((name) => ({
 		t: name,
-		u: getPostLink(`collections/${slugify(name)}`, true),
+		u: getPostLink(slugify(name), true),
 		k: "collection",
 	}));
 
