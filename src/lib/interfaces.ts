@@ -85,6 +85,7 @@ export interface Block {
 	ColumnList?: ColumnList;
 	TableOfContents?: TableOfContents;
 	LinkToPage?: LinkToPage;
+	ChildDatabase?: ChildDatabase;
 	ListItems?: Block[];
 
 	// Footnotes (populated by extractFootnotes during build)
@@ -291,6 +292,39 @@ export interface TableRow {
 
 export interface TableCell {
 	RichTexts: RichText[];
+}
+
+export interface SelectValue {
+	Name: string;
+	Color: string;
+}
+
+export interface ChildDatabaseRow {
+	PageId: string;
+	Title: string;
+	// URL-safe name, unique within the database; the row's page is rendered at
+	// <post URL>/<Slug>/.
+	Slug: string;
+	// Link in the row's title (e.g. the problem's LeetCode URL), if any.
+	Url: string | null;
+	LastEditedTime: string;
+	// Value of the first date property, else the row's creation date.
+	Date: string;
+	// Values of the tags (first multi-select) property.
+	Groups: SelectValue[];
+	// Values of the single-select columns, keyed by property name.
+	Selects: Record<string, SelectValue | null>;
+}
+
+// An inline database, rendered as a table in the order of its first view,
+// with its first multi-select property (tags) and select properties as columns.
+export interface ChildDatabase {
+	Title: string;
+	// Name and options of the tags (first multi-select) property, if any.
+	GroupBy: string | null;
+	GroupOptions: SelectValue[];
+	SelectColumns: { Name: string; Options: SelectValue[] }[];
+	Rows: ChildDatabaseRow[];
 }
 
 export interface ColumnList {

@@ -67,6 +67,8 @@ import type {
 	Emoji,
 	FileObject,
 	LinkToPage,
+	ChildDatabase,
+	SelectValue,
 	Mention,
 	InterlinkedContent,
 	NAudio,
@@ -2219,6 +2221,15 @@ async function _buildBlock(blockObject: responses.BlockObject, pageId?: string):
 				block.TableOfContents = tableOfContents;
 			}
 			break;
+		case "child_database":
+			{
+				const childDatabase = await getChildDatabase(
+					blockObject.id,
+					blockObject.child_database?.title || "",
+				);
+				if (childDatabase) block.ChildDatabase = childDatabase;
+			}
+			break;
 		case "link_to_page":
 			if (blockObject.link_to_page && blockObject.link_to_page.page_id) {
 				const linkToPage: LinkToPage = {
@@ -2410,6 +2421,236 @@ export function notionPageIdFromUrl(href: string | undefined | null): string | n
 }
 
 /** Last edit time of a page outside the database, or null if it can't be read. */
+// Retry a Notion API call, giving up at once on 4xx errors.
+async function notionCall<T>(fn: () => Promise<T>): Promise<T> {
+	return retry(
+		async (bail) => {
+			try {
+				return await fn();
+			} catch (error: unknown) {
+				if (error instanceof APIResponseError && error.status >= 400 && error.status < 500) {
+					bail(error);
+				}
+				throw error;
+			}
+		},
+		{ retries: numberOfRetry, minTimeout: minTimeout, factor: factor },
+	) as Promise<T>;
+}
+
+// Data source of an inline database (a database's first data source).
+async function getChildDataSource(databaseId: string): Promise<{
+	id: string;
+	properties: Record<string, any>; // eslint-disable-line @typescript-eslint/no-explicit-any
+} | null> {
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any
+	const db: any = await notionCall(() => client.databases.retrieve({ database_id: databaseId }));
+	const dataSourceId = db?.data_sources?.[0]?.id;
+	if (!dataSourceId) return null;
+	// eslint-disable-next-line @typescript-eslint/no-explicit-any
+	const ds: any = await notionCall(() =>
+		client.dataSources.retrieve({ data_source_id: dataSourceId }),
+	);
+	return { id: dataSourceId, properties: ds?.properties || {} };
+}
+
+const selectOptions = (prop: any): SelectValue[] =>
+	// eslint-disable-line @typescript-eslint/no-explicit-any
+	(prop?.select?.options || prop?.multi_select?.options || []).map(
+		(o: { name: string; color: string }) => ({ Name: o.name, Color: o.color }),
+	);
+
+// Position of each row in the database's first view, by page ID (empty if
+// the view can't be read).
+async function getChildDatabaseViewOrder(databaseId: string): Promise<Map<string, number>> {
+	const order = new Map<string, number>();
+	try {
+		// eslint-disable-next-line @typescript-eslint/no-explicit-any
+		const views: any = await notionCall(
+			() => client.views.list({ database_id: databaseId } as any), // eslint-disable-line @typescript-eslint/no-explicit-any
+		);
+		const viewId = views?.results?.[0]?.id;
+		if (!viewId) return order;
+		// eslint-disable-next-line @typescript-eslint/no-explicit-any
+		let res: any = await notionCall(
+			() => client.views.queries.create({ view_id: viewId } as any), // eslint-disable-line @typescript-eslint/no-explicit-any
+		);
+		const queryId = res.id;
+		for (;;) {
+			for (const r of res.results || []) order.set(r.id, order.size);
+			if (!res.has_more || !res.next_cursor) break;
+			const cursor = res.next_cursor;
+			res = await notionCall(
+				() =>
+					client.views.queries.results({
+						view_id: viewId,
+						query_id: queryId,
+						start_cursor: cursor,
+						page_size: 100,
+					} as any), // eslint-disable-line @typescript-eslint/no-explicit-any
+			);
+		}
+	} catch (error) {
+		console.warn(
+			`[child-database] Can't read the view order of ${databaseId}: ${(error as Error).message}`,
+		);
+	}
+	return order;
+}
+
+// Read an inline database for rendering: all rows in the order of its first
+// view, with its first multi-select property (tags) and its single-select
+// properties.
+async function getChildDatabase(databaseId: string, title: string): Promise<ChildDatabase | null> {
+	try {
+		const source = await getChildDataSource(databaseId);
+		if (!source) return null;
+		const props = Object.entries(source.properties);
+		const titleProp = props.find(([, p]) => p.type === "title")?.[0];
+		const groupEntry = props.find(([, p]) => p.type === "multi_select");
+		const selectEntries = props.filter(([, p]) => p.type === "select");
+		const dateProp = props.find(([, p]) => p.type === "date")?.[0];
+
+		// eslint-disable-next-line @typescript-eslint/no-explicit-any
+		let pages: any[] = [];
+		let cursor: string | undefined = undefined;
+		do {
+			// eslint-disable-next-line @typescript-eslint/no-explicit-any
+			const res: any = await notionCall(
+				() =>
+					client.dataSources.query({
+						data_source_id: source.id,
+						page_size: 100,
+						// Newer API versions return only the properties asked for.
+						filter_properties: [
+							titleProp,
+							groupEntry?.[0],
+							dateProp,
+							...selectEntries.map(([n]) => n),
+						]
+							.filter((n): n is string => !!n)
+							.map((n) => source.properties[n]?.id ?? n),
+						...(cursor ? { start_cursor: cursor } : {}),
+					} as any), // eslint-disable-line @typescript-eslint/no-explicit-any
+			);
+			pages = pages.concat(res.results);
+			cursor = res.has_more ? res.next_cursor : undefined;
+		} while (cursor);
+
+		const rows = pages
+			.filter((pg) => pg.object === "page" && !pg.in_trash && !pg.archived)
+			.map((pg) => {
+				const pp = pg.properties || {};
+				const selects: Record<string, SelectValue | null> = {};
+				for (const [name] of selectEntries) {
+					const v = pp[name]?.select;
+					selects[name] = v ? { Name: v.name, Color: v.color } : null;
+				}
+				const rowTitle = titleProp
+					? (pp[titleProp]?.title || []).map((t: { plain_text: string }) => t.plain_text).join("")
+					: "";
+				return {
+					PageId: pg.id as string,
+					Title: rowTitle,
+					Slug: "",
+					Url:
+						(titleProp
+							? (pp[titleProp]?.title || []).find((t: { href?: string }) => t.href)?.href
+							: null) || null,
+					LastEditedTime: pg.last_edited_time as string,
+					Date: ((dateProp && pp[dateProp]?.date?.start) || pg.created_time || "").slice(0, 10),
+					Groups: groupEntry
+						? (pp[groupEntry[0]]?.multi_select || []).map((o: { name: string; color: string }) => ({
+								Name: o.name,
+								Color: o.color,
+							}))
+						: [],
+					Selects: selects,
+				};
+			})
+			.filter((r) => r.Title.trim());
+
+		// Keep the order of the database's first view (e.g. a manually ordered
+		// table), as the API's own query order differs from it.
+		const viewOrder = await getChildDatabaseViewOrder(databaseId);
+		if (viewOrder.size) {
+			rows.sort(
+				(a, b) =>
+					(viewOrder.get(a.PageId) ?? Number.MAX_SAFE_INTEGER) -
+					(viewOrder.get(b.PageId) ?? Number.MAX_SAFE_INTEGER),
+			);
+		}
+
+		// Unique URL-safe names for the rows' pages.
+		const usedSlugs = new Set<string>();
+		for (const r of rows) {
+			const base = slugify(r.Title) || r.PageId.replace(/-/g, "");
+			let slug = base;
+			for (let i = 2; usedSlugs.has(slug); i++) slug = `${base}-${i}`;
+			usedSlugs.add(slug);
+			r.Slug = slug;
+		}
+
+		return {
+			Title: title,
+			GroupBy: groupEntry ? groupEntry[0] : null,
+			GroupOptions: groupEntry ? selectOptions(groupEntry[1]) : [],
+			SelectColumns: selectEntries.map(([name, p]) => ({ Name: name, Options: selectOptions(p) })),
+			Rows: rows,
+		};
+	} catch (error) {
+		console.warn(
+			`[child-database] Can't read inline database ${databaseId} (is it shared with the integration?): ${(error as Error).message}`,
+		);
+		return null;
+	}
+}
+
+// Latest edit time of any row in the inline databases directly on a page, so
+// a post mirroring that page is rebuilt when a row changes (row edits don't
+// update the page's own edit time).
+async function getChildDatabasesLastEditedTime(pageId: string): Promise<Date | null> {
+	let latest: Date | null = null;
+	try {
+		// eslint-disable-next-line @typescript-eslint/no-explicit-any
+		let blocks: any[] = [];
+		let cursor: string | undefined = undefined;
+		do {
+			// eslint-disable-next-line @typescript-eslint/no-explicit-any
+			const res: any = await notionCall(() =>
+				client.blocks.children.list({
+					block_id: pageId,
+					page_size: 100,
+					...(cursor ? { start_cursor: cursor } : {}),
+				}),
+			);
+			blocks = blocks.concat(res.results);
+			cursor = res.has_more ? res.next_cursor : undefined;
+		} while (cursor);
+
+		for (const b of blocks.filter((b) => b.type === "child_database")) {
+			const source = await getChildDataSource(b.id);
+			if (!source) continue;
+			// eslint-disable-next-line @typescript-eslint/no-explicit-any
+			const res: any = await notionCall(
+				() =>
+					client.dataSources.query({
+						data_source_id: source.id,
+						page_size: 1,
+						sorts: [{ timestamp: "last_edited_time", direction: "descending" }],
+					} as any), // eslint-disable-line @typescript-eslint/no-explicit-any
+			);
+			const t = res.results?.[0]?.last_edited_time;
+			if (t && (!latest || new Date(t) > latest)) latest = new Date(t);
+		}
+	} catch (error) {
+		console.warn(
+			`[child-database] Can't check inline databases of ${pageId}: ${(error as Error).message}`,
+		);
+	}
+	return latest;
+}
+
 async function getPageLastEditedTime(pageId: string): Promise<Date | null> {
 	try {
 		const page = (await retry(
@@ -2473,7 +2714,19 @@ async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 	// linked page (which can live anywhere the integration can access).
 	// If the linked page can't be read, fall back to a plain external link.
 	const mirrorCandidate = notionPageIdFromUrl(externalUrl);
-	const contentLastEdited = mirrorCandidate ? await getPageLastEditedTime(mirrorCandidate) : null;
+	const mirroredPageLastEdited = mirrorCandidate
+		? await getPageLastEditedTime(mirrorCandidate)
+		: null;
+	const childDatabasesLastEdited =
+		mirrorCandidate && mirroredPageLastEdited
+			? await getChildDatabasesLastEditedTime(mirrorCandidate)
+			: null;
+	const contentLastEdited =
+		childDatabasesLastEdited &&
+		mirroredPageLastEdited &&
+		childDatabasesLastEdited > mirroredPageLastEdited
+			? childDatabasesLastEdited
+			: mirroredPageLastEdited;
 	const mirroredPageId = contentLastEdited ? mirrorCandidate : null;
 	const isExternal = !!externalUrl && !mirroredPageId;
 

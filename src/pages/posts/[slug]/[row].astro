@@ -1,0 +1,113 @@
+---
+// Pages for the rows of inline databases in posts: a post whose content has
+// an inline database (e.g. a list of solved problems) gets one page per row at
+// /posts/<post>/<row>/, rendered from the row's Notion page.
+import NotionBlocks from "@/components/NotionBlocks.astro";
+import PostLayout from "@/layouts/BlogPost.astro";
+import {
+	getNavLink,
+	resetCurrentHeadings,
+	resetFirstImage,
+	setCurrentHeadings,
+} from "@/lib/blog-helpers";
+import { getAllPosts, getPostContentByPostId } from "@/lib/notion/client";
+import type { Block, ChildDatabaseRow, Post } from "@/lib/interfaces";
+import { buildHeadings } from "@/utils";
+
+export async function getStaticPaths() {
+	// Inline database blocks anywhere in a post's block tree (defined here:
+	// Astro runs getStaticPaths on its own, without the rest of this file).
+	const findChildDatabases = function findChildDatabases(
+		value: unknown,
+		found: Block[] = [],
+		seen = new Set<unknown>(),
+	): Block[] {
+		if (!value || typeof value !== "object" || seen.has(value)) return found;
+		seen.add(value);
+		if (Array.isArray(value)) {
+			for (const v of value) findChildDatabases(v, found, seen);
+			return found;
+		}
+		const block = value as Block;
+		if (block.Type === "child_database" && block.ChildDatabase) found.push(block);
+		for (const v of Object.values(value)) findChildDatabases(v, found, seen);
+		return found;
+	};
+
+	const posts = (await getAllPosts()).filter((post) => !post.IsExternal);
+	const paths = [];
+	for (const post of posts) {
+		const { blocks } = await getPostContentByPostId(post);
+		for (const db of findChildDatabases(blocks)) {
+			for (const row of db.ChildDatabase!.Rows) {
+				paths.push({ params: { slug: post.Slug, row: row.Slug }, props: { parent: post, row } });
+			}
+		}
+	}
+	return paths;
+}
+
+interface Props {
+	parent: Post;
+	row: ChildDatabaseRow;
+}
+
+const { parent, row } = Astro.props;
+
+// The row's page, shown like a post (its blocks are cached by edit time).
+const post: Post = {
+	...parent,
+	PageId: row.PageId,
+	ContentPageId: null,
+	Title: row.Title,
+	Slug: `${parent.Slug}/${row.Slug}`,
+	Excerpt: "",
+	Date: row.Date,
+	LastUpdatedDate: "",
+	LastUpdatedTimeStamp: new Date(row.LastEditedTime),
+	Tags: [],
+	FeaturedImage: null,
+	Pinned: false,
+	BlueSkyPostLink: "",
+};
+
+resetCurrentHeadings();
+const { blocks, footnotesInPage } = await getPostContentByPostId(post);
+const headings = buildHeadings(blocks) || [];
+setCurrentHeadings(headings);
+const parentLink = getNavLink(`/posts/${parent.Slug}/`);
+---
+
+{resetFirstImage() && (
+	<PostLayout
+		post={post}
+		ogImage={`/og-image/${parent.Slug}.png`}
+		headings={headings}
+		shouldUseCache={false}
+		footnotesInPage={footnotesInPage}
+	>
+		<div class="post-body database-row-page max-w-[708px] lg:max-w-none print:max-w-full">
+			<p class="mb-4 text-sm">
+				<a class="text-link" href={parentLink}>
+					← {parent.Title}
+				</a>
+				{row.Url && (
+					<>
+						{" · "}
+						<a class="text-link" href={row.Url} target="_blank" rel="noopener noreferrer">
+							{new URL(row.Url).hostname.replace(/^www\./, "")} ↗
+						</a>
+					</>
+				)}
+			</p>
+			<NotionBlocks blocks={blocks} />
+		</div>
+	</PostLayout>
+)}
+
+<style is:global>
+	/* Show solutions in full: no scrolling inside code boxes on these pages. */
+	.database-row-page .code-scroll {
+		max-height: none;
+	}
+</style>

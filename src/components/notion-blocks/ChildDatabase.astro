@@ -1,0 +1,164 @@
+---
+// An inline Notion database: one table in the order of the database's first
+// view, with its tags (first multi-select property) and single-select
+// properties as columns, followed by a count of rows per option of each
+// single-select property (e.g. how many are Done, Revising, To learn). Row
+// names link to the rows' own pages; ↗ links to the URL in the row's title.
+import type { Block, SelectValue } from "@/lib/interfaces.ts";
+import { getNotionColorToTailwindColor } from "@/utils/style-helpers";
+
+export interface Props {
+	block: Block;
+	setId?: boolean;
+}
+
+const { block, setId = true } = Astro.props;
+const db = block.ChildDatabase;
+
+// Each row's page is rendered at <this post's URL>/<row slug>/ (see
+// src/pages/posts/[slug]/[row].astro).
+const basePath = Astro.url.pathname.endsWith("/") ? Astro.url.pathname : `${Astro.url.pathname}/`;
+
+const badge = (v: SelectValue) => getNotionColorToTailwindColor(v.Color + "-background", true);
+
+// Columns: the first select (e.g. Level), the tags, then the other selects.
+const [firstSelect, ...otherSelects] = db?.SelectColumns ?? [];
+
+// Rows per option of each select property, in the property's option order.
+const summaries = (db?.SelectColumns ?? []).map((col) => {
+	const counts = col.Options.map((option) => ({
+		option,
+		count: db!.Rows.filter((r) => r.Selects[col.Name]?.Name === option.Name).length,
+	}));
+	const unset = db!.Rows.filter((r) => !r.Selects[col.Name]).length;
+	return { name: col.Name, counts: counts.filter((c) => c.count > 0), unset };
+});
+const total = db?.Rows.length ?? 0;
+
+// Solid versions of Notion's option colors, for the bar segments.
+const barColors: Record<string, string> = {
+	gray: "#9b9a97",
+	brown: "#9f6b53",
+	orange: "#d9730d",
+	yellow: "#dfab01",
+	green: "#0f7b6c",
+	blue: "#0b6e99",
+	purple: "#6940a5",
+	pink: "#ad1a72",
+	red: "#e03e3e",
+};
+const barColor = (color: string) => barColors[color] ?? barColors.gray;
+const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
+---
+
+{db && (
+	<div class="child-database my-4" id={setId ? block.Id : undefined}>
+		<div class="overflow-x-auto">
+			<table class="w-full text-sm">
+				<thead>
+					<tr class="text-left">
+						<th class="py-1 pe-3">#</th>
+						<th class="py-1 pe-3">Problem</th>
+						{firstSelect && <th class="py-1 pe-3">{firstSelect.Name}</th>}
+						{db.GroupBy && <th class="py-1 pe-3">{db.GroupBy}</th>}
+						{otherSelects.map((c) => (
+							<th class="py-1 pe-3">{c.Name}</th>
+						))}
+					</tr>
+				</thead>
+				<tbody>
+					{db.Rows.map((r, i) => (
+						<tr class="border-accent-2/20 border-t align-top">
+							<td class="py-1 pe-3 opacity-50">{i + 1}</td>
+							<td class="py-1 pe-3">
+								<a class="text-link" href={`${basePath}${r.Slug}/`}>
+									{r.Title}
+								</a>
+								{r.Url && (
+									<a
+										class="ms-1 text-xs opacity-60 hover:opacity-100"
+										href={r.Url}
+										target="_blank"
+										rel="noopener noreferrer"
+										title={r.Url}
+										aria-label={`${r.Title} (external link)`}
+									>
+										↗
+									</a>
+								)}
+							</td>
+							{firstSelect && (
+								<td class="py-1 pe-3 whitespace-nowrap">
+									{r.Selects[firstSelect.Name] && (
+										<span class={`notion-tag ${badge(r.Selects[firstSelect.Name]!)}`}>
+											{r.Selects[firstSelect.Name]!.Name}
+										</span>
+									)}
+								</td>
+							)}
+							{db.GroupBy && (
+								<td class="py-1 pe-3">
+									{r.Groups.map((g) => (
+										<span class={`notion-tag me-1 mb-1 inline-block ${badge(g)}`}>{g.Name}</span>
+									))}
+								</td>
+							)}
+							{otherSelects.map((c) => {
+								const v = r.Selects[c.Name];
+								return (
+									<td class="py-1 pe-3 whitespace-nowrap">
+										{v && <span class={`notion-tag ${badge(v)}`}>{v.Name}</span>}
+									</td>
+								);
+							})}
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
+
+		{summaries.length > 0 && (
+			<div class="child-database-summary mt-8">
+				<p class="mb-3 font-semibold">{total} problems</p>
+				{summaries.map(({ name, counts, unset }) => (
+					<div class="mb-5">
+						<p class="mb-1 text-sm font-semibold">{name}</p>
+						<div
+							class="flex h-4 w-full overflow-hidden rounded"
+							role="img"
+							aria-label={`${name}: ${counts.map((c) => `${c.option.Name} ${c.count}`).join(", ")}${unset ? `, not set ${unset}` : ""}`}
+						>
+							{counts.map((c) => (
+								<div
+									style={`width: ${pct(c.count)}; background: ${barColor(c.option.Color)}`}
+									title={`${c.option.Name}: ${c.count}`}
+								/>
+							))}
+							{unset > 0 && (
+								<div
+									class="bg-gray-400/30"
+									style={`width: ${pct(unset)}`}
+									title={`Not set: ${unset}`}
+								/>
+							)}
+						</div>
+						<ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+							{counts.map((c) => (
+								<li>
+									<span class={`notion-tag ${badge(c.option)}`}>{c.option.Name}</span>{" "}
+									<b>{c.count}</b> <span class="opacity-60">({pct(c.count)})</span>
+								</li>
+							))}
+							{unset > 0 && (
+								<li>
+									<span class="notion-tag">Not set</span> <b>{unset}</b>{" "}
+									<span class="opacity-60">({pct(unset)})</span>
+								</li>
+							)}
+						</ul>
+					</div>
+				))}
+			</div>
+		)}
+	</div>
+)}
