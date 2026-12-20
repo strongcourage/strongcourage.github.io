@@ -300,7 +300,7 @@ jobs:
           SITE: ${{ steps.pages.outputs.origin }}
           BASE: ${{ steps.pages.outputs.base_path }}
         run: |
-          echo "NOTION_API_SECRET = $NOTION_API_SECRET"
+          # (removed: echoing the Notion token into a public build log)
           echo "GITHUB_PAGES = $GITHUB_PAGES"
           echo "SITE = $SITE"
           echo "BASE = $BASE"
