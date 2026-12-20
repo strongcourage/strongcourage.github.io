@@ -4,6 +4,7 @@ import type { RichText } from "@/lib/interfaces.ts";
 import NPagePopover from "@/components/popover/NPagePopover.astro";
 import NBlocksPopover from "@/components/popover/NBlocksPopover.astro";
 import { githubRepoFromUrl, getGithubStars, formatStars } from "@/lib/github-stars.ts";
+import { getCitations } from "@/lib/scholar-citations.ts";
 
 export interface Props {
 	richText: RichText;
@@ -19,6 +20,13 @@ const shouldWrapWithAnchor = hreflink && !richText.Mention;
 const starRepo =
 	shouldWrapWithAnchor && richText.Annotation?.Bold ? githubRepoFromUrl(hreflink) : null;
 const stars = starRepo ? await getGithubStars(starRepo) : null;
+
+// Bold links whose text is a paper title on the Google Scholar profile get a
+// citation-count badge (see lib/scholar-citations.ts).
+const citations =
+	shouldWrapWithAnchor && richText.Annotation?.Bold && !starRepo
+		? await getCitations(richText.PlainText)
+		: null;
 ---
 
 {shouldWrapWithAnchor ? (
@@ -83,6 +91,18 @@ const stars = starRepo ? await getGithubStars(starRepo) : null;
 					aria-label={`${stars} GitHub stars`}
 				>
 					★ {formatStars(stars)}
+				</a>
+			)}
+			{citations !== null && (
+				<a
+					href={citations.url}
+					class="github-stars scholar-citations"
+					target="_blank"
+					rel="noopener noreferrer"
+					title={`Cited by ${citations.count} (Google Scholar)`}
+					aria-label={`Cited by ${citations.count} on Google Scholar`}
+				>
+					Cited by {citations.count.toLocaleString("en-US")}
 				</a>
 			)}
 		</>

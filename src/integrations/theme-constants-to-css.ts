@@ -701,7 +701,7 @@ ${createCssVariables("dark")}
   }
 
   .reading-column {
-    @apply max-w-[708px] sm:mr-20 print:mr-auto print:max-w-full;
+    @apply max-w-[708px] sm:mr-20 lg:mr-0 lg:max-w-none print:mr-auto print:max-w-full;
   }
 
   /* Toggle */
@@ -3232,6 +3232,30 @@ html.dark :not(.datatable-ascending):not(.datatable-descending)>.datatable-sorte
   html details.toggle[open] .rotate-svg {
     rotate: initial !important;
     transform: rotate(90deg) !important;
+  }
+}
+
+/* Gentle fade-in of the page content on load. */
+@layer components {
+  .reading-column {
+    animation: page-fade-up 450ms ease-out both;
+  }
+
+  @keyframes page-fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reading-column {
+      animation: none;
+    }
   }
 }`;
 

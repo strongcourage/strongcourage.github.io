@@ -43,7 +43,7 @@
 		// The slug of the Notion page you want to use as your website's home page.
 		"home-page-slug": "home",
 		// If true, a section with the 5 most recent posts will be displayed on the home page.
-		"recent-posts-on-home-page": true,
+		"recent-posts-on-home-page": false,
 		// The number of posts to show on each page of a paginated list (e.g., /posts, /tags/mytag).
 		"number-of-posts-per-page": 10,
 		// The name of the Notion 'Collection' property value for pages that should appear in the main navigation menu. These are treated as static pages (e.g., 'About', 'Contact') rather than blog posts.
@@ -68,33 +68,33 @@
 		colors: {
 			// Background colors
 			bg: {
-				light: "249 249 249",
-				dark: "28 30 32",
+				light: "250 250 252",
+				dark: "17 19 31",
 			},
 			// Main text colors
 			text: {
-				light: "34 39 42",
-				dark: "255 255 255",
+				light: "30 33 48",
+				dark: "236 238 245",
 			},
 			// Link colors
 			link: {
-				light: "85 123 118",
-				dark: "199 200 203",
+				light: "79 70 229",
+				dark: "165 180 252",
 			},
 			// Primary accent color (e.g., for titles, highlights)
 			accent: {
-				light: "203 41 65",
-				dark: "41 188 136",
+				light: "124 58 237",
+				dark: "192 132 252",
 			},
 			// Secondary accent color (e.g., for borders, subtle highlights)
 			"accent-2": {
-				light: "17 17 17",
-				dark: "237 237 237",
+				light: "13 148 136",
+				dark: "94 234 212",
 			},
 			// Color for blockquotes and other special text
 			quote: {
-				light: "203 41 65",
-				dark: "205 254 183",
+				light: "124 58 237",
+				dark: "196 181 253",
 			},
 		},
 		"fontfamily-google-fonts": {
@@ -295,7 +295,8 @@
 				"generate-footnotes-section": true,
 				// Defines how footnote markers are displayed within the text.
 				// (Recommended) On large screens, displays footnotes in the margin. On smaller screens, it falls back to a popover.
-				"show-in-margin-on-large-screens": true,
+				// Off here: on large screens the content column spans the header width, so there is no free margin.
+				"show-in-margin-on-large-screens": false,
 			},
 		},
 

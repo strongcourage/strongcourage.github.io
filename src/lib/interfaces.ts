@@ -28,6 +28,8 @@ export interface Post {
 	BlueSkyPostLink: string | "";
 	IsExternal: boolean;
 	ExternalUrl: string | null;
+	// Notion page whose content is shown for this post (External URL pointing at a Notion page).
+	ContentPageId?: string | null;
 	ExternalContent?: ExternalContentDescriptor | null;
 	/**
 	 * Authors from Notion multi-select property.

@@ -625,7 +625,9 @@ export async function getPostContentByPostId(post: Post): Promise<{
 		}
 	} else {
 		// CACHE MISS PATH: Post was updated or no cache exists
-		const { blocks: allBlocks, fileBlocks } = await getAllBlocksByBlockId(post.PageId);
+		const { blocks: allBlocks, fileBlocks } = await getAllBlocksByBlockId(
+			post.ContentPageId || post.PageId,
+		);
 		blocks = allBlocks;
 
 		// Download all files in parallel
@@ -2371,6 +2373,57 @@ function _validPageObject(pageObject: responses.PageObject): boolean {
 	return !!prop.Page?.title && prop.Page.title.length > 0;
 }
 
+/** Page ID (dashed UUID) from a notion.site / notion.so / notion.com page URL, else null. */
+export function notionPageIdFromUrl(href: string | undefined | null): string | null {
+	if (!href) return null;
+	let url: URL;
+	try {
+		url = new URL(href);
+	} catch {
+		return null;
+	}
+	const host = url.hostname;
+	const isNotion =
+		host === "notion.so" ||
+		host.endsWith(".notion.so") ||
+		host === "notion.site" ||
+		host.endsWith(".notion.site") ||
+		host === "notion.com" ||
+		host.endsWith(".notion.com");
+	if (!isNotion) return null;
+	const match = url.pathname.match(/([0-9a-f]{32})\/?$/i);
+	if (!match) return null;
+	const id = match[1].toLowerCase();
+	return `${id.slice(0, 8)}-${id.slice(8, 12)}-${id.slice(12, 16)}-${id.slice(16, 20)}-${id.slice(20)}`;
+}
+
+/** Last edit time of a page outside the database, or null if it can't be read. */
+async function getPageLastEditedTime(pageId: string): Promise<Date | null> {
+	try {
+		const page = (await retry(
+			async (bail) => {
+				try {
+					return await client.pages.retrieve({ page_id: pageId });
+				} catch (error: unknown) {
+					if (error instanceof APIResponseError) {
+						if (error.status && error.status >= 400 && error.status < 500) {
+							bail(error);
+						}
+					}
+					throw error;
+				}
+			},
+			{ retries: numberOfRetry, minTimeout: minTimeout, factor: factor },
+		)) as { last_edited_time?: string };
+		return page.last_edited_time ? new Date(page.last_edited_time) : null;
+	} catch (error) {
+		console.warn(
+			`[mirrored-page] Can't read Notion page ${pageId} (is it shared with the integration?): ${(error as Error).message}`,
+		);
+		return null;
+	}
+}
+
 async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 	const prop = pageObject.properties;
 
@@ -2403,7 +2456,14 @@ async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 		prop["External URL"] && "url" in prop["External URL"] && prop["External URL"]?.url
 			? prop["External URL"].url.trim()
 			: "";
-	const isExternal = !!externalUrl;
+	// An External URL pointing at another Notion page mirrors that page: the
+	// entry stays a normal post on this site, but its content is read from the
+	// linked page (which can live anywhere the integration can access).
+	// If the linked page can't be read, fall back to a plain external link.
+	const mirrorCandidate = notionPageIdFromUrl(externalUrl);
+	const contentLastEdited = mirrorCandidate ? await getPageLastEditedTime(mirrorCandidate) : null;
+	const mirroredPageId = contentLastEdited ? mirrorCandidate : null;
+	const isExternal = !!externalUrl && !mirroredPageId;
 
 	const slugValue = prop.Slug?.formula?.string ? slugify(prop.Slug.formula.string) : "";
 	const externalContentDescriptor = resolveExternalContentDescriptor(externalUrl);
@@ -2453,7 +2513,12 @@ async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 	const post: Post = {
 		PageId: pageObject.id,
 		Title: prop.Page?.title ? prop.Page.title.map((richText) => richText.plain_text).join("") : "",
-		LastUpdatedTimeStamp: new Date(pageObject.last_edited_time),
+		// Use the newer of the entry's and the mirrored page's edit times so
+		// caches are invalidated when either changes.
+		LastUpdatedTimeStamp:
+			contentLastEdited && contentLastEdited > new Date(pageObject.last_edited_time)
+				? contentLastEdited
+				: new Date(pageObject.last_edited_time),
 		Icon: icon,
 		Cover: cover,
 		Collection: prop.Collection?.select ? prop.Collection.select.name : "",
@@ -2473,8 +2538,9 @@ async function _buildPost(pageObject: responses.PageObject): Promise<Post> {
 				? prop["Bluesky Post Link"].url
 				: "",
 		IsExternal: isExternal,
-		ExternalUrl: externalUrl || null,
-		ExternalContent: externalContentDescriptor,
+		ExternalUrl: mirroredPageId ? null : externalUrl || null,
+		ExternalContent: mirroredPageId ? null : externalContentDescriptor,
+		ContentPageId: mirroredPageId,
 		Authors: authors,
 	};
 	return post;

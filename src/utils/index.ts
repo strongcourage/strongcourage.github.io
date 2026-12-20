@@ -90,13 +90,20 @@ export async function getMenu(): Promise<
 		}))
 		.sort((a, b) => a.Rank - b.Rank);
 
+	const toLink = async (page: (typeof rankedPages)[number]) => ({
+		title: page.Title,
+		path: withTrailingSlash(getNavLink(page.Slug === HOME_PAGE_SLUG ? "/" : "/" + page.Slug)),
+		icon: await resolveIcon(page.Icon),
+	});
+	// Pages with a Notion Rank above this come after the collection links in the menu
+	// (unranked pages count as 99, so they go last too).
+	const AFTER_COLLECTIONS_RANK = 10;
 	const pageLinks = await Promise.all(
-		rankedPages.map(async (page) => ({
-			title: page.Title,
-			path: withTrailingSlash(getNavLink(page.Slug === HOME_PAGE_SLUG ? "/" : "/" + page.Slug)),
-			icon: await resolveIcon(page.Icon),
-		})),
+		rankedPages.filter((p) => p.Rank <= AFTER_COLLECTIONS_RANK).map(toLink),
+	);
+	const trailingPageLinks = await Promise.all(
+		rankedPages.filter((p) => p.Rank > AFTER_COLLECTIONS_RANK).map(toLink),
 	);
 
-	return [...pageLinks, ...collectionLinks];
+	return [...pageLinks, ...collectionLinks, ...trailingPageLinks];
 }
