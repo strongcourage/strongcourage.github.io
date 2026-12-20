@@ -46,10 +46,13 @@ const rssContentEnhancer = (): AstroIntegration => {
 				// Extract base URL from channel link
 				const baseUrl = rssData.rss.channel.link.replace(/\/$/, ""); // Remove trailing slash if present
 
-				// Ensure items are in an array
-				const items = Array.isArray(rssData.rss.channel.item)
-					? rssData.rss.channel.item
-					: [rssData.rss.channel.item];
+				// Ensure items are in an array (an empty feed has no `item` key at all)
+				const rawItems = rssData.rss.channel.item;
+				const items = rawItems === undefined || rawItems === null
+					? []
+					: Array.isArray(rawItems)
+						? rawItems
+						: [rawItems];
 
 				// Process each item
 				for (const item of items) {
