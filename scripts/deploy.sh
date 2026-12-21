@@ -39,6 +39,32 @@ touch dist/.nojekyll
 OUT=$(mktemp -d)
 trap 'rm -rf "$OUT"' EXIT
 cp -R dist/. "$OUT"
+
+# Asset names are content-hashed, so each build renames its CSS/JS. Browsers
+# may still hold a page from the previous deploy (Pages caches HTML for 10
+# min), and that page would load unstyled if its assets were gone. So keep the
+# previous deploy's own assets for one more deploy. _astro/.build-assets lists
+# each build's own files, so older carried-over files drop out next time.
+(cd "$OUT/_astro" && ls -A) > "$OUT/_astro/.build-assets"
+PREV=$(mktemp -d)
+trap 'rm -rf "$OUT" "$PREV"' EXIT
+if git -C "$ROOT" fetch -q "$REMOTE" gh-pages 2>/dev/null &&
+  git -C "$ROOT" archive FETCH_HEAD _astro | tar -x -C "$PREV" 2>/dev/null; then
+  if [ -f "$PREV/_astro/.build-assets" ]; then
+    KEEP=$(cat "$PREV/_astro/.build-assets")
+  else
+    KEEP=$(cd "$PREV/_astro" && ls -A)
+  fi
+  carried=0
+  while IFS= read -r f; do
+    if [ -n "$f" ] && [ "$f" != ".build-assets" ] && [ -f "$PREV/_astro/$f" ] && [ ! -e "$OUT/_astro/$f" ]; then
+      cp "$PREV/_astro/$f" "$OUT/_astro/$f"
+      carried=$((carried + 1))
+    fi
+  done <<<"$KEEP"
+  echo "Kept $carried asset(s) from the previous deploy."
+fi
+
 cd "$OUT"
 git init -q -b gh-pages
 git add -A
