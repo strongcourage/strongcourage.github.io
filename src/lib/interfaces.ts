@@ -324,6 +324,8 @@ export interface ChildDatabase {
 	GroupBy: string | null;
 	GroupOptions: SelectValue[];
 	SelectColumns: { Name: string; Options: SelectValue[] }[];
+	// The date property shown for each row (null: rows show their creation date).
+	DateColumn: string | null;
 	Rows: ChildDatabaseRow[];
 }
 

@@ -2596,6 +2596,7 @@ async function getChildDatabase(databaseId: string, title: string): Promise<Chil
 			GroupBy: groupEntry ? groupEntry[0] : null,
 			GroupOptions: groupEntry ? selectOptions(groupEntry[1]) : [],
 			SelectColumns: selectEntries.map(([name, p]) => ({ Name: name, Options: selectOptions(p) })),
+			DateColumn: dateProp ?? null,
 			Rows: rows,
 		};
 	} catch (error) {

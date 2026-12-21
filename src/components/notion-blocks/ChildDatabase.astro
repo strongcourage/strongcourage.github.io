@@ -1,10 +1,10 @@
 ---
 // An inline Notion database: one table in the order of the database's first
 // view, with its tags (first multi-select property) and single-select
-// properties as columns, followed by a count of rows per option of each
+// properties as columns, preceded by a count of rows per option of each
 // single-select property (e.g. how many are Done, Revising, To learn). Row
 // names link to the rows' own pages; ↗ links to the URL in the row's title.
-import type { Block, SelectValue } from "@/lib/interfaces.ts";
+import type { Block, ChildDatabaseRow, SelectValue } from "@/lib/interfaces.ts";
 import { getNotionColorToTailwindColor } from "@/utils/style-helpers";
 
 export interface Props {
@@ -48,11 +48,64 @@ const barColors: Record<string, string> = {
 	red: "#e03e3e",
 };
 const barColor = (color: string) => barColors[color] ?? barColors.gray;
+// Dates are shown only for rows marked Done (e.g. Status = Done).
+const isDone = (r: ChildDatabaseRow) => Object.values(r.Selects).some((v) => v?.Name === "Done");
+
+// "2026-09-29" -> "29 Sep 2026".
+const months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+const formatDate = (d: string) => {
+	const [y, m, day] = d.split("-");
+	return `${Number(day)} ${months[Number(m) - 1]} ${y}`;
+};
 const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 ---
 
 {db && (
 	<div class="child-database my-4" id={setId ? block.Id : undefined}>
+		{summaries.length > 0 && (
+			<div class="child-database-summary mb-6">
+				<p class="mb-3 font-semibold">{total} problems</p>
+				{summaries.map(({ name, counts, unset }) => (
+					<div class="mb-5">
+						<p class="mb-1 text-sm font-semibold">{name}</p>
+						<div
+							class="flex h-4 w-full overflow-hidden rounded"
+							role="img"
+							aria-label={`${name}: ${counts.map((c) => `${c.option.Name} ${c.count}`).join(", ")}${unset ? `, not set ${unset}` : ""}`}
+						>
+							{counts.map((c) => (
+								<div
+									style={`width: ${pct(c.count)}; background: ${barColor(c.option.Color)}`}
+									title={`${c.option.Name}: ${c.count}`}
+								/>
+							))}
+							{unset > 0 && (
+								<div
+									class="bg-gray-400/30"
+									style={`width: ${pct(unset)}`}
+									title={`Not set: ${unset}`}
+								/>
+							)}
+						</div>
+						<ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+							{counts.map((c) => (
+								<li>
+									<span class={`notion-tag ${badge(c.option)}`}>{c.option.Name}</span>{" "}
+									<b>{c.count}</b> <span class="opacity-60">({pct(c.count)})</span>
+								</li>
+							))}
+							{unset > 0 && (
+								<li>
+									<span class="notion-tag">Not set</span> <b>{unset}</b>{" "}
+									<span class="opacity-60">({pct(unset)})</span>
+								</li>
+							)}
+						</ul>
+					</div>
+				))}
+			</div>
+		)}
+
 		<div class="overflow-x-auto">
 			<table class="w-full text-sm">
 				<thead>
@@ -64,6 +117,7 @@ const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 						{otherSelects.map((c) => (
 							<th class="py-1 pe-3">{c.Name}</th>
 						))}
+						<th class="py-1 pe-3">{db.DateColumn ?? "Date"}</th>
 					</tr>
 				</thead>
 				<tbody>
@@ -111,54 +165,14 @@ const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 									</td>
 								);
 							})}
+							<td class="py-1 pe-3 whitespace-nowrap tabular-nums opacity-70">
+								{r.Date && isDone(r) && <time datetime={r.Date}>{formatDate(r.Date)}</time>}
+							</td>
 						</tr>
 					))}
 				</tbody>
 			</table>
 		</div>
 
-		{summaries.length > 0 && (
-			<div class="child-database-summary mt-8">
-				<p class="mb-3 font-semibold">{total} problems</p>
-				{summaries.map(({ name, counts, unset }) => (
-					<div class="mb-5">
-						<p class="mb-1 text-sm font-semibold">{name}</p>
-						<div
-							class="flex h-4 w-full overflow-hidden rounded"
-							role="img"
-							aria-label={`${name}: ${counts.map((c) => `${c.option.Name} ${c.count}`).join(", ")}${unset ? `, not set ${unset}` : ""}`}
-						>
-							{counts.map((c) => (
-								<div
-									style={`width: ${pct(c.count)}; background: ${barColor(c.option.Color)}`}
-									title={`${c.option.Name}: ${c.count}`}
-								/>
-							))}
-							{unset > 0 && (
-								<div
-									class="bg-gray-400/30"
-									style={`width: ${pct(unset)}`}
-									title={`Not set: ${unset}`}
-								/>
-							)}
-						</div>
-						<ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
-							{counts.map((c) => (
-								<li>
-									<span class={`notion-tag ${badge(c.option)}`}>{c.option.Name}</span>{" "}
-									<b>{c.count}</b> <span class="opacity-60">({pct(c.count)})</span>
-								</li>
-							))}
-							{unset > 0 && (
-								<li>
-									<span class="notion-tag">Not set</span> <b>{unset}</b>{" "}
-									<span class="opacity-60">({pct(unset)})</span>
-								</li>
-							)}
-						</ul>
-					</div>
-				))}
-			</div>
-		)}
 	</div>
 )}
