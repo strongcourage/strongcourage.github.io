@@ -131,7 +131,10 @@ const paginationProps = {
 <>
 	<PageLayout meta={meta}>
 		<div class="listing-grid">
-			<section aria-label="Blog post list" class="col-span-3 print:col-span-full">
+			<section
+			aria-label="Blog post list"
+			class={`${uniqueTags.length ? "col-span-3" : "col-span-full"} print:col-span-full`}
+		>
 				{FULL_PREVIEW_COLLECTIONS.includes(collection) ? (
 					/* Full preview (stream) mode for full-preview collections */
 					<ul class="space-y-4 text-start">

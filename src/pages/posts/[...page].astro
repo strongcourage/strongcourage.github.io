@@ -16,7 +16,10 @@ import Icon from "@/components/ui/Icon.astro";
 import { slugify } from "@/utils";
 
 export const getStaticPaths = (async ({ paginate }) => {
-	const posts = await getAllPosts();
+	// Only the Posts collection: other collections (e.g. Books) have their own listing.
+	const posts = (await getAllPosts()).filter(
+		(post) => !post.Collection || slugify(post.Collection) === "posts",
+	);
 
 	// Apply the underscore slug filter if HIDE_UNDERSCORE_SLUGS_IN_LISTS is true
 	const filteredPosts = HIDE_UNDERSCORE_SLUGS_IN_LISTS
@@ -53,7 +56,10 @@ const paginationProps = {
 
 <PageLayout meta={meta}>
 	<div class="listing-grid">
-		<section aria-label="Blog post list" class="col-span-3 print:col-span-full">
+		<section
+			aria-label="Blog post list"
+			class={`${uniqueTags.length ? "col-span-3" : "col-span-full"} print:col-span-full`}
+		>
 			{LISTING_VIEW === "gallery" ? (
 				<div class="gallery-grid">
 					{page.data.map((post) => (
