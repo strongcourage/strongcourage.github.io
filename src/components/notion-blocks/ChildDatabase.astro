@@ -35,6 +35,13 @@ const summaries = (db?.SelectColumns ?? []).map((col) => {
 });
 const total = db?.Rows.length ?? 0;
 
+// The summary bars track progress, so only show them when there's progress to
+// show. Hide them when the table has a Status column and every row shares the
+// same status (e.g. all "Done"): the distribution is then uninformative.
+const hasStatus = (db?.SelectColumns ?? []).some((c) => c.Name === "Status");
+const statusValues = new Set((db?.Rows ?? []).map((r) => r.Selects["Status"]?.Name ?? ""));
+const allSameStatus = hasStatus && statusValues.size <= 1;
+
 // Solid versions of Notion's option colors, for the bar segments.
 const barColors: Record<string, string> = {
 	gray: "#9b9a97",
@@ -66,7 +73,7 @@ const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 
 {db && (
 	<div class="child-database my-4" id={setId ? block.Id : undefined}>
-		{total > 1 && summaries.length > 0 && (
+		{total > 1 && summaries.length > 0 && !allSameStatus && (
 			<div class="child-database-summary mb-6">
 				<p class="mb-3 font-semibold">{total} {total === 1 ? rowLabel.toLowerCase() : rowsLabel}</p>
 				{summaries.map(({ name, counts, unset }) => (
