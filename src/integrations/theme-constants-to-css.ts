@@ -566,6 +566,13 @@ ${createCssVariables("dark")}
      @apply max-h-[340px] overflow-scroll print:max-h-full min-w-0;
   }
 
+  /* Grow the <pre> to the width of its widest line so its background covers the
+     whole horizontal scroll area (otherwise it stops at the viewport width and
+     scrolled-past content sits on the page's white background). */
+  .code-scroll pre {
+     @apply w-max min-w-full;
+  }
+
   .code-mermaid {
      @apply max-h-none min-w-0;
   }
