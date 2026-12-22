@@ -39,7 +39,7 @@ export async function getStaticPaths() {
 	for (const post of posts) {
 		const { blocks } = await getPostContentByPostId(post);
 		for (const db of findChildDatabases(blocks)) {
-			for (const row of db.ChildDatabase!.Rows) {
+			for (const row of db.ChildDatabase!.Rows.filter((r) => r.HasPage !== false)) {
 				paths.push({ params: { slug: post.Slug, row: row.Slug }, props: { parent: post, row } });
 			}
 		}

@@ -95,7 +95,34 @@ export default (): AstroIntegration => ({
 								interlinkedContentInPage: null,
 								entryId: entry.PageId,
 							})
-						: getPostContentByPostId(entry).then((result) => {
+						: getPostContentByPostId(entry).then(async (result) => {
+								// Inline-database rows render as their own pages (see
+								// src/pages/posts/[slug]/[row].astro). Pre-fetch each row's
+								// content here too, so images inside a row are downloaded to
+								// src/assets/notion before the build's image glob is captured.
+								// eslint-disable-next-line @typescript-eslint/no-explicit-any
+								const findChildDatabases = (value: any, found: any[] = [], seen = new Set()) => {
+									if (!value || typeof value !== "object" || seen.has(value)) return found;
+									seen.add(value);
+									if (Array.isArray(value)) {
+										for (const v of value) findChildDatabases(v, found, seen);
+										return found;
+									}
+									if (value.Type === "child_database" && value.ChildDatabase) found.push(value);
+									for (const v of Object.values(value)) findChildDatabases(v, found, seen);
+									return found;
+								};
+								for (const db of findChildDatabases(result.blocks)) {
+									for (const row of db.ChildDatabase.Rows) {
+										if (row.HasPage === false) continue;
+										await getPostContentByPostId({
+											...entry,
+											PageId: row.PageId,
+											ContentPageId: undefined,
+											LastUpdatedTimeStamp: new Date(row.LastEditedTime),
+										});
+									}
+								}
 								return {
 									interlinkedContentInPage: result.interlinkedContentInPage,
 									entryId: entry.PageId,

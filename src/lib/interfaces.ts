@@ -310,6 +310,8 @@ export interface ChildDatabaseRow {
 	LastEditedTime: string;
 	// Value of the first date property, else the row's creation date.
 	Date: string;
+	// False for rows not written yet (Status "To write"): no link, no page.
+	HasPage?: boolean;
 	// Values of the tags (first multi-select) property.
 	Groups: SelectValue[];
 	// Values of the single-select columns, keyed by property name.
@@ -320,6 +322,8 @@ export interface ChildDatabaseRow {
 // with its first multi-select property (tags) and select properties as columns.
 export interface ChildDatabase {
 	Title: string;
+	// Name of the title property (e.g. "Topic"), used for the table header.
+	TitleColumn: string | null;
 	// Name and options of the tags (first multi-select) property, if any.
 	GroupBy: string | null;
 	GroupOptions: SelectValue[];

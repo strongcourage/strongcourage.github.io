@@ -57,14 +57,18 @@ const formatDate = (d: string) => {
 	const [y, m, day] = d.split("-");
 	return `${Number(day)} ${months[Number(m) - 1]} ${y}`;
 };
+// Header and count label from the title property ("Topic" -> "169 topics");
+// a generic "Name" keeps "Problem".
+const rowLabel = !db?.TitleColumn || db.TitleColumn === "Name" ? "Problem" : db.TitleColumn;
+const rowsLabel = rowLabel.toLowerCase().endsWith("s") ? rowLabel.toLowerCase() : `${rowLabel.toLowerCase()}s`;
 const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 ---
 
 {db && (
 	<div class="child-database my-4" id={setId ? block.Id : undefined}>
-		{summaries.length > 0 && (
+		{total > 1 && summaries.length > 0 && (
 			<div class="child-database-summary mb-6">
-				<p class="mb-3 font-semibold">{total} problems</p>
+				<p class="mb-3 font-semibold">{total} {total === 1 ? rowLabel.toLowerCase() : rowsLabel}</p>
 				{summaries.map(({ name, counts, unset }) => (
 					<div class="mb-5">
 						<p class="mb-1 text-sm font-semibold">{name}</p>
@@ -111,7 +115,7 @@ const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 				<thead>
 					<tr class="text-left">
 						<th class="py-1 pe-3">#</th>
-						<th class="py-1 pe-3">Problem</th>
+						<th class="py-1 pe-3">{rowLabel}</th>
 						{firstSelect && <th class="py-1 pe-3">{firstSelect.Name}</th>}
 						{db.GroupBy && <th class="py-1 pe-3">{db.GroupBy}</th>}
 						{otherSelects.map((c) => (
@@ -125,9 +129,13 @@ const pct = (n: number) => `${((100 * n) / Math.max(total, 1)).toFixed(1)}%`;
 						<tr class="border-accent-2/20 border-t align-top">
 							<td class="py-1 pe-3 opacity-50">{i + 1}</td>
 							<td class="py-1 pe-3">
-								<a class="text-link" href={`${basePath}${r.Slug}/`}>
-									{r.Title}
-								</a>
+								{r.HasPage === false ? (
+									<span>{r.Title}</span>
+								) : (
+									<a class="text-link" href={`${basePath}${r.Slug}/`}>
+										{r.Title}
+									</a>
+								)}
 								{r.Url && (
 									<a
 										class="ms-1 text-xs opacity-60 hover:opacity-100"

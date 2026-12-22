@@ -2566,6 +2566,8 @@ async function getChildDatabase(databaseId: string, title: string): Promise<Chil
 							}))
 						: [],
 					Selects: selects,
+					// Rows marked "To write" have no notes yet: listed, but no page.
+					HasPage: !Object.values(selects).some((v) => v?.Name === "To write"),
 				};
 			})
 			.filter((r) => r.Title.trim());
@@ -2593,6 +2595,7 @@ async function getChildDatabase(databaseId: string, title: string): Promise<Chil
 
 		return {
 			Title: title,
+			TitleColumn: titleProp ?? null,
 			GroupBy: groupEntry ? groupEntry[0] : null,
 			GroupOptions: groupEntry ? selectOptions(groupEntry[1]) : [],
 			SelectColumns: selectEntries.map(([name, p]) => ({ Name: name, Options: selectOptions(p) })),
