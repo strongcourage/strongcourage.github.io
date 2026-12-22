@@ -48,7 +48,11 @@ if (downloadedImage && OPTIMIZE_IMAGES) {
 // Infer size for external images to prevent CLS
 let externalImageDimensions = null;
 const isBundledExternalAsset =
-	externalImageUrl.includes("/external-posts/") || externalImageUrl.includes("/custom-components/");
+	externalImageUrl.includes("/external-posts/") ||
+	externalImageUrl.includes("/custom-components/") ||
+	// Images we host in the site repo (e.g. /offsec/<machine>/imgN.webp) are
+	// shipped with the build; don't fetch them over the network for sizing.
+	externalImageUrl.includes("/offsec/");
 if (
 	externalImageUrl &&
 	/^https?:\/\//.test(externalImageUrl) &&
