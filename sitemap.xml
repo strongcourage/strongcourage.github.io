@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url><loc>https://strongcourage.github.io/posts/coding-interview-patterns/</loc></url><url><loc>https://strongcourage.github.io/posts/ai4soar-hackathon/</loc></url><url><loc>https://strongcourage.github.io/posts/networkfuzzer-5g-dicom/</loc></url><url><loc>https://strongcourage.github.io/posts/hands-on-network-threat-detection-and-response-using-acas/</loc></url><url><loc>https://strongcourage.github.io/posts/offsec-pg-writeups/</loc></url><url><loc>https://strongcourage.github.io/posts/video-recon/</loc></url><url><loc>https://strongcourage.github.io/posts/enum/</loc></url><url><loc>https://strongcourage.github.io/posts/oscp/</loc></url><url><loc>https://strongcourage.github.io/posts/vhl/</loc></url><url><loc>https://strongcourage.github.io/posts/story/</loc></url><url><loc>https://strongcourage.github.io/posts/aflgo/</loc></url><url><loc>https://strongcourage.github.io/travel/</loc></url><url><loc>https://strongcourage.github.io/news/</loc></url><url><loc>https://strongcourage.github.io/</loc></url><url><loc>https://strongcourage.github.io/posts/</loc></url>
+</urlset>

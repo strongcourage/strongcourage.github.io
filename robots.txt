@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://strongcourage.github.io/sitemap.xml
