@@ -44,7 +44,6 @@ const wordmarkLogoSrc = getNavLink("/images/md5ecu-logo.png");
 
 <header id="main-header" class="site-header group">
 	<div class="flex sm:flex-col">
-		<div class="flex flex-col gap-y-1.5">
 		<a
 			href={getNavLink("/")}
 			class="inline-flex items-center sm:relative sm:inline-flex"
@@ -94,12 +93,6 @@ const wordmarkLogoSrc = getNavLink("/images/md5ecu-logo.png");
 				<span class="text-xl font-bold sm:text-2xl">{siteInfo.title}</span>
 			)}
 		</a>
-		{wordmarkLogoSrc && (
-			<p class="max-w-[20rem] text-sm font-semibold opacity-80 sm:text-base">
-				Hello! I'm a Senior Security Researcher &amp; Project Manager
-			</p>
-		)}
-		</div>
 		<nav id="navigation-menu" class="nav-menu" aria-label="Main menu">
 			{menuLinks.map((link) => (
 				<a
