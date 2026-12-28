@@ -33,8 +33,13 @@ export default (): AstroIntegration => ({
 			// Download to BOTH locations:
 			// 1. src/assets/notion for Astro image optimization (header)
 			// 2. public/notion for OG image generation
-			await downloadFile(url, true, true); // to src/assets/notion
-			await downloadFile(url, false, true); // to public/notion
+			//
+			// NOTE: isFavicon is intentionally false here. We ship a custom
+			// favicon (public/favicon.ico, the Minecraft "MD" tile) that is NOT
+			// derived from the Notion icon, so we must not let this step
+			// regenerate favicon.ico from the Notion database icon on every build.
+			await downloadFile(url, true, false); // to src/assets/notion
+			await downloadFile(url, false, false); // to public/notion
 		},
 	},
 });
