@@ -35,6 +35,11 @@ if (shouldUseLocalLogo) {
 
 const rss_path = getNavLink("/rss/");
 const rssFeedUrl = new URL(getNavLink("/rss.xml"), Astro.site).toString();
+
+// Custom "MD5ecu" wordmark logo, shipped in public/images/. It replaces the
+// Notion icon + site-title lockup in the header (set to "" to fall back to the
+// Notion database icon + title).
+const wordmarkLogoSrc = getNavLink("/images/md5ecu-logo.png");
 ---
 
 <header id="main-header" class="site-header group">
@@ -44,7 +49,15 @@ const rssFeedUrl = new URL(getNavLink("/rss.xml"), Astro.site).toString();
 			class="inline-flex items-center grayscale transition-[filter] duration-200 ease-out hover:filter-none sm:relative sm:inline-block"
 			aria-current={currentPath === "/" ? "page" : false}
 		>
-			{logo?.Type === "emoji" ? (
+			{wordmarkLogoSrc ? (
+				<img
+					class="h-10 w-auto object-contain sm:h-14"
+					loading="eager"
+					fetchpriority="high"
+					src={wordmarkLogoSrc}
+					alt={siteInfo.title}
+				/>
+			) : logo?.Type === "emoji" ? (
 				<>
 					<span class="me-3 h-10 w-10 sm:absolute sm:start-[-4.5rem] sm:me-0 sm:h-15 sm:w-15">
 						{logoEmoji}
