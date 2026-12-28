@@ -139,8 +139,12 @@ const useGiscus =
 <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 <title>{siteTitle}</title>
 
-{/* Icons / Favicon */}
-<link rel="icon" href={faviconLink} sizes="any" />
+{/* Icons / Favicon — Minecraft "MD" mark. PNG links use fresh URLs so browsers
+   that cached the old icon pick these up; the .ico is cache-busted with ?v=md. */}
+<link rel="icon" href={`${faviconLink}?v=md`} sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href={getNavLink("/images/md-favicon-32.png")} />
+<link rel="icon" type="image/png" sizes="192x192" href={getNavLink("/images/md-favicon-192.png")} />
+<link rel="apple-touch-icon" sizes="180x180" href={getNavLink("/images/md-favicon-180.png")} />
 <link rel="canonical" href={canonicalURL} />
 {hasMarkdownAlternate && <link rel="alternate" type="text/markdown" href={markdownAlternateUrl} />}
 

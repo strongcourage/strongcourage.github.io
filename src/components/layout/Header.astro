@@ -44,22 +44,20 @@ const wordmarkLogoSrc = getNavLink("/images/md5ecu-logo.png");
 
 <header id="main-header" class="site-header group">
 	<div class="flex sm:flex-col">
+		<div class="flex flex-col gap-y-1.5">
 		<a
 			href={getNavLink("/")}
-			class="inline-flex flex-wrap items-center gap-x-3 gap-y-1 sm:relative sm:inline-flex"
+			class="inline-flex items-center sm:relative sm:inline-flex"
 			aria-current={currentPath === "/" ? "page" : false}
 		>
 			{wordmarkLogoSrc ? (
-				<>
-					<img
-						class="h-10 w-auto object-contain sm:h-14"
-						loading="eager"
-						fetchpriority="high"
-						src={wordmarkLogoSrc}
-						alt={siteInfo.title}
-					/>
-					<span class="text-lg font-bold sm:text-xl">Hello! I'm Manh Nguyen.</span>
-				</>
+				<img
+					class="h-10 w-auto object-contain sm:h-14"
+					loading="eager"
+					fetchpriority="high"
+					src={wordmarkLogoSrc}
+					alt={siteInfo.title}
+				/>
 			) : logo?.Type === "emoji" ? (
 				<>
 					<span class="me-3 h-10 w-10 sm:absolute sm:start-[-4.5rem] sm:me-0 sm:h-15 sm:w-15">
@@ -96,6 +94,12 @@ const wordmarkLogoSrc = getNavLink("/images/md5ecu-logo.png");
 				<span class="text-xl font-bold sm:text-2xl">{siteInfo.title}</span>
 			)}
 		</a>
+		{wordmarkLogoSrc && (
+			<p class="max-w-[20rem] text-sm font-semibold opacity-80 sm:text-base">
+				Hello! I'm a Senior Security Researcher &amp; Project Manager
+			</p>
+		)}
+		</div>
 		<nav id="navigation-menu" class="nav-menu" aria-label="Main menu">
 			{menuLinks.map((link) => (
 				<a
