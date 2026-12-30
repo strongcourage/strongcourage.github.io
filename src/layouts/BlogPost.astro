@@ -81,7 +81,7 @@ const metaAuthor = getMetaAuthor();
 		hasMarkdownAlternate,
 	}}
 >
-	<div class="reading-column">
+	<div class:list={["reading-column post-reading-column", { "has-toc": !!headings.length }]}>
 		<article class="break-words" data-pagefind-body>
 			<PagefindIconMetadata post={post} />
 			<div id="blog-hero">
@@ -96,9 +96,16 @@ const metaAuthor = getMetaAuthor();
 				)}
 			</div>
 		</article>
-		{!!headings.length && <TOC headings={headings} />}
 	</div>
-	<div class="max-w-[708px] sm:mr-20 lg:mr-0 lg:max-w-none print:hidden">
+	{/* Keep outside .reading-column: its fade-in leaves a transform, which would make the
+	    fixed TOC position itself against the column (on top of the text), not the viewport. */}
+	{!!headings.length && <TOC headings={headings} />}
+	<div
+		class:list={[
+			"post-reading-column max-w-[708px] sm:mr-20 lg:mr-0 lg:max-w-none print:hidden",
+			{ "has-toc": !!headings.length },
+		]}
+	>
 		<aside class="" data-pagefind-ignore="all">
 			<WebMentions />
 			<PostComments post={post} />

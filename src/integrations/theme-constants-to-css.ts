@@ -973,6 +973,14 @@ ${createCssVariables("dark")}
     @apply decoration-accent-2/20 hover:decoration-accent/40 ml-2 inline-flex max-w-full items-center justify-center text-sm underline decoration-wavy hidden sm:inline;
   }
 
+  /* Between lg and ~1170px the wide column reaches the viewport edge, so leave room
+     there for the floating TOC / copy buttons. Resolves to 0 on wider screens. */
+  @media (width >= 64rem) and (width < 73rem) {
+    .post-reading-column {
+      padding-inline-end: calc(584px - 50vw);
+    }
+  }
+
   /* TOC */
   .toc-container {
     @apply fixed top-auto right-4 ${tocContainerBottom} z-10 block sm:top-40 sm:bottom-auto print:hidden;
@@ -992,6 +1000,36 @@ ${createCssVariables("dark")}
 
   .toc-visual {
     @apply h-[2px] rounded-full transition-colors duration-200;
+  }
+
+  /* Posts and pages: from 72rem up the TOC is always open beside the text: 200px menu + 16px edge + 24px
+     gap. The column gives up only the width it needs; from ~1536px that is nothing. */
+  @media screen and (width >= 72rem) {
+    .post-reading-column.has-toc {
+      padding-inline-end: max(0px, calc(768px - 50vw));
+    }
+
+    .post-reading-column.has-toc ~ .toc-container {
+      top: 11rem;
+    }
+
+    .post-reading-column.has-toc ~ .toc-container .visual-container {
+      display: none;
+    }
+
+    /* !important beats the hidden-state utility classes the hover/resize script toggles */
+    .post-reading-column.has-toc ~ .toc-container .toc-content {
+      visibility: visible !important;
+      opacity: 1 !important;
+      translate: none !important;
+      right: 0;
+      width: 200px;
+      max-height: calc(100vh - 17rem);
+      border-width: 0 0 0 1px;
+      border-radius: 0;
+      box-shadow: none;
+      padding-block: 0;
+    }
   }
 
   .bottom-toc-button {

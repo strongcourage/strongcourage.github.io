@@ -172,7 +172,7 @@ if (pageFound && page.Slug === HOME_PAGE_SLUG && RECENT_POSTS_ON_HOME_PAGE) {
 				hasMarkdownAlternate: MARKDOWN_EXPORT_ENABLED,
 			}}
 		>
-			<div class="reading-column">
+			<div class:list={["reading-column post-reading-column", { "has-toc": !!headings.length }]}>
 				<article class="break-words" data-pagefind-body>
 					<PagefindIconMetadata post={page} />
 					{shouldUseCache && cachedHtml ? (
@@ -196,11 +196,12 @@ if (pageFound && page.Slug === HOME_PAGE_SLUG && RECENT_POSTS_ON_HOME_PAGE) {
 								)}{" "}
 						</div>
 					)}
-					{!!headings.length && <TOC headings={headings} />}
 				</article>
 			</div>
+			{/* Outside .reading-column so its fade-in transform does not trap the fixed TOC */}
+			{!!headings.length && <TOC headings={headings} />}
 			{RECENT_POSTS_ON_HOME_PAGE && recent_posts && (
-				<div class="reading-column">
+				<div class:list={["reading-column post-reading-column", { "has-toc": !!headings.length }]}>
 					<h2 id="auto-recent-posts" class="hasId">
 						<strong class="font-semibold">Recent Posts</strong>
 					</h2>
