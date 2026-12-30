@@ -392,8 +392,13 @@ ${createCssVariables("dark")}
     @apply text-3xl font-bold text-accent-2;
   }
 
-  /* Same green as the "MD" in public/images/md5ecu-logo.png */
+  /* Green of the "MD" in public/images/md5ecu-logo.png: exact in dark mode, a darker
+     shade in light mode, where the exact one is too pale to read (2.4:1 contrast). */
   .post-title {
+    color: rgb(93 145 48);
+  }
+
+  :root.dark .post-title {
     color: rgb(116 180 60);
   }
 
