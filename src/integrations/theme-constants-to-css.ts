@@ -392,6 +392,11 @@ ${createCssVariables("dark")}
     @apply text-3xl font-bold text-accent-2;
   }
 
+  /* Same green as the "MD" in public/images/md5ecu-logo.png */
+  .post-title {
+    color: rgb(116 180 60);
+  }
+
   .notion-h1 {
     @apply mt-8 mb-1 cursor-pointer text-2xl font-semibold;
   }
