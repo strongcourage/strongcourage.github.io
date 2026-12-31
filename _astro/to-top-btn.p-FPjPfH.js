@@ -1,0 +1,1 @@
+document.addEventListener(`DOMContentLoaded`,function(){let e=document.getElementById(`to-top-btn`),t=document.getElementById(`main-header`);function n(t){t.forEach(t=>{e&&(e.dataset.show=(!t.isIntersecting).toString())})}e?.addEventListener(`click`,()=>{document.documentElement.scrollTo({top:0,behavior:`smooth`})});let r=new IntersectionObserver(n);t&&r.observe(t)});
