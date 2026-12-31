@@ -1,0 +1,391 @@
+---
+import PageLayout from "@/layouts/Base.astro";
+import data from "@/data/directed-fuzzing.json";
+
+const meta = {
+	title: "Awesome Directed Fuzzing",
+	description: `An interactive map of ${data.papers.length} research papers on directed greybox fuzzing and how they cite each other.`,
+};
+---
+
+<PageLayout meta={meta}>
+	<div class="adf" data-pagefind-ignore>
+		<div class="adf-bar">
+			<h1 class="title post-title">Awesome Directed Fuzzing</h1>
+			<div id="adf-crumb"></div>
+			<div class="adf-row">
+				<button id="adf-bMap" aria-pressed="true">Map</button>
+				<button id="adf-bTime" aria-pressed="false">Timeline</button>
+				<button id="adf-bVenue" aria-pressed="false">Venues</button>
+				<button id="adf-bBack" hidden>Back <kbd>Esc</kbd></button>
+				<button id="adf-bFind">Find <kbd>F</kbd></button>
+			</div>
+		</div>
+		<div class="adf-body">
+			<div id="adf-stage">
+				<svg
+					role="group"
+					aria-label="Citation graph. The same papers are listed as buttons in the panel."
+					><g id="adf-edges"></g><g id="adf-nodes"></g><g id="adf-labels"></g></svg
+				>
+				<div id="adf-tip" hidden></div>
+				<div id="adf-key"></div>
+			</div>
+			<aside id="adf-panel" aria-label="Paper details"></aside>
+		</div>
+	</div>
+</PageLayout>
+
+<script>
+	import "../scripts/directed-fuzzing.js";
+</script>
+
+<style is:global>
+	/* The map needs more width than an article, so this page lets main span the window. */
+	body:has(.adf) > main {
+		width: 100%;
+		margin-inline: 0;
+		padding-inline: 0;
+	}
+	body:has(.adf) {
+		overflow-x: clip;
+	}
+	.adf {
+		--bg: var(--color-bgColor);
+		--ink: var(--color-textColor);
+		--mute: color-mix(in srgb, var(--ink) 68%, var(--bg));
+		--line: color-mix(in srgb, var(--ink) 16%, var(--bg));
+		--btn: color-mix(in srgb, var(--ink) 7%, var(--bg));
+		--btn-hover: color-mix(in srgb, var(--ink) 14%, var(--bg));
+		--dot: rgb(93 145 48);
+		--in: #d4501f;
+		--out: #2f74c8;
+		--edge: 0.07;
+		width: calc(100vw - 4rem);
+		max-width: 1680px;
+		margin-inline: calc(50% - min(50vw - 2rem, 840px));
+		font-size: 14px;
+		line-height: 1.55;
+	}
+	:root.dark .adf {
+		--dot: rgb(116 180 60);
+		--in: #e8603a;
+		--out: #4a8fe0;
+	}
+	.adf button {
+		cursor: pointer;
+		border-radius: 6px;
+		padding: 5px 12px;
+		background: var(--btn);
+	}
+	.adf button:hover {
+		background: var(--btn-hover);
+	}
+	.adf button[aria-pressed="true"] {
+		background: var(--ink);
+		color: var(--bg);
+	}
+	.adf kbd {
+		font: inherit;
+		font-size: 12px;
+		color: var(--mute);
+		margin-left: 3px;
+	}
+	.adf :focus-visible {
+		outline: 2px solid var(--out);
+		outline-offset: 2px;
+	}
+	.adf-bar {
+		display: flex;
+		align-items: center;
+		gap: 10px 16px;
+		margin-bottom: 14px;
+	}
+	.adf-bar h1 {
+		white-space: nowrap;
+	}
+	#adf-crumb {
+		flex: 1;
+		min-width: 0;
+		color: var(--mute);
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
+	}
+	.adf-row,
+	.adf .row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 7px;
+	}
+	.adf-body {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 410px;
+		height: max(600px, calc(100vh - 13.5rem));
+		border: 1px solid var(--line);
+		border-radius: 10px;
+		overflow: hidden;
+	}
+	#adf-stage {
+		position: relative;
+		min-width: 0;
+		min-height: 0;
+	}
+	.adf svg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		display: block;
+	}
+	#adf-nodes g {
+		cursor: pointer;
+		transition: opacity 0.25s;
+	}
+	#adf-nodes .dot {
+		fill: var(--dot);
+		stroke: var(--bg);
+		stroke-width: 2;
+		transition:
+			fill 0.25s,
+			r 0.5s;
+	}
+	#adf-nodes .hit {
+		fill: transparent;
+	}
+	#adf-nodes .in .dot {
+		fill: var(--in);
+	}
+	#adf-nodes .out .dot {
+		fill: var(--out);
+	}
+	#adf-nodes .sel .dot {
+		fill: var(--dot);
+		stroke: var(--ink);
+	}
+	#adf-nodes .hover .dot {
+		stroke: var(--ink);
+	}
+	#adf-nodes .dim {
+		opacity: 0.15;
+	}
+	#adf-nodes .gone {
+		opacity: 0;
+		pointer-events: none;
+	}
+	#adf-edges line {
+		stroke: var(--ink);
+		stroke-opacity: var(--edge);
+	}
+	#adf-edges .in {
+		stroke: var(--in);
+		stroke-opacity: 0.4;
+	}
+	#adf-edges .out {
+		stroke: var(--out);
+		stroke-opacity: 0.5;
+	}
+	#adf-edges .dim {
+		stroke-opacity: 0.015;
+	}
+	#adf-edges .gone {
+		stroke-opacity: 0;
+	}
+	#adf-labels text {
+		fill: var(--ink);
+		font-size: 12px;
+		paint-order: stroke;
+		stroke: var(--bg);
+		stroke-width: 3px;
+		pointer-events: none;
+	}
+	#adf-labels .sub {
+		fill: var(--mute);
+		font-size: 11px;
+	}
+	#adf-labels .year {
+		fill: var(--mute);
+		font-size: 13px;
+	}
+	#adf-labels .name {
+		pointer-events: auto;
+		cursor: pointer;
+	}
+	#adf-labels .name:hover {
+		text-decoration: underline;
+	}
+	#adf-labels line {
+		stroke: var(--mute);
+		stroke-opacity: 0.5;
+		stroke-dasharray: 2 3;
+	}
+	#adf-labels rect {
+		fill: none;
+		stroke: var(--line);
+	}
+	#adf-tip {
+		position: absolute;
+		z-index: 3;
+		pointer-events: none;
+		max-width: 300px;
+		padding: 8px 10px;
+		font-size: 13px;
+		background: var(--bg);
+		border: 1px solid var(--line);
+		border-radius: 6px;
+		box-shadow: 0 4px 14px rgb(0 0 0 / 0.18);
+	}
+	#adf-tip div {
+		color: var(--mute);
+	}
+	#adf-key {
+		position: absolute;
+		inset: auto 20px 14px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 4px 18px;
+		font-size: 13px;
+		color: var(--mute);
+		pointer-events: none;
+	}
+	#adf-key a {
+		pointer-events: auto;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	.adf i {
+		display: inline-block;
+		width: 10px;
+		height: 10px;
+		margin-right: 7px;
+		border-radius: 50%;
+	}
+	#adf-panel {
+		min-height: 0;
+		padding: 18px 22px 36px;
+		overflow-y: auto;
+		overflow-wrap: anywhere;
+		border-left: 1px solid var(--line);
+	}
+	#adf-panel h2 {
+		margin: 2px 0 8px;
+		font-size: 20px;
+		line-height: 1.35;
+		font-weight: 600;
+	}
+	#adf-panel h3 {
+		margin: 24px 0 4px;
+		font-weight: 600;
+	}
+	.adf .mute {
+		color: var(--mute);
+	}
+	.adf .mute a {
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	.adf .abs {
+		white-space: pre-line;
+	}
+	.adf .links {
+		margin-top: 14px;
+	}
+	.adf .links a {
+		padding: 5px 12px;
+		border-radius: 6px;
+		background: var(--btn);
+	}
+	.adf .links a:hover {
+		background: var(--btn-hover);
+	}
+	#adf-q {
+		width: 100%;
+		margin: 14px 0 10px;
+		padding: 8px 11px;
+		color: inherit;
+		background: var(--btn);
+		border: 1px solid var(--line);
+		border-radius: 6px;
+	}
+	#adf-q::placeholder {
+		color: var(--mute);
+		opacity: 1;
+	}
+	#adf-panel ul {
+		margin: 12px 0 0;
+		padding: 0;
+		list-style: none;
+	}
+	#adf-panel li {
+		border-top: 1px solid var(--line);
+	}
+	#adf-panel li button {
+		display: block;
+		width: 100%;
+		padding: 10px 0;
+		text-align: left;
+		background: none;
+		border-radius: 0;
+	}
+	#adf-panel li button:hover b {
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+	#adf-panel li b {
+		display: block;
+		font-weight: 500;
+		line-height: 1.45;
+	}
+	#adf-panel li span {
+		font-size: 13px;
+		color: var(--mute);
+	}
+	@media (max-width: 1100px) {
+		.adf-body {
+			grid-template-columns: minmax(0, 1fr) 330px;
+		}
+		#adf-key {
+			bottom: 6px;
+		}
+	}
+	@media (max-width: 800px) {
+		.adf {
+			width: 100%;
+			margin-inline: 0;
+		}
+		.adf-bar {
+			flex-wrap: wrap;
+		}
+		.adf-bar h1 {
+			flex: 1 0 100%;
+			white-space: normal;
+		}
+		.adf-body {
+			display: block;
+			height: auto;
+		}
+		#adf-stage {
+			height: 58vh;
+			min-height: 360px;
+			margin-bottom: 54px;
+		}
+		#adf-panel {
+			overflow: visible;
+			padding: 16px 14px 32px;
+			border-left: 0;
+			border-top: 1px solid var(--line);
+		}
+		#adf-key {
+			inset: calc(100% + 4px) 14px auto;
+			font-size: 12px;
+		}
+		.adf kbd {
+			display: none;
+		}
+	}
+	@media (prefers-reduced-motion: reduce) {
+		#adf-nodes * {
+			transition: none !important;
+		}
+	}
+</style>

@@ -1396,6 +1396,13 @@ ${createCssVariables("dark")}
   .site-header {
     @apply relative mb-8 flex w-full items-center justify-between sm:ps-[4.5rem] lg:-ml-[25%] lg:w-[150%];
   }
+  /* Just above lg the 150%-wide header is wider than the window, which cut off
+     the theme icon. Stop it 24px before the edge; no effect from 1104px up. */
+  @media (width >= 64rem) and (width < 69rem) {
+    .site-header {
+      width: calc(50vw + 504px);
+    }
+  }
   .nav-menu {
     @apply bg-bgColor/90 text-accent absolute -inset-x-4 top-14 hidden flex-col items-end rounded-md py-2 text-base shadow-sm backdrop-blur-sm group-[.menu-open]:z-50 group-[.menu-open]:flex sm:static sm:z-auto sm:-ms-4 sm:mt-1 sm:flex sm:flex-row sm:items-center sm:rounded-none sm:py-0 sm:text-sm sm:shadow-none sm:backdrop-blur-none lg:text-base print:hidden gap-y-3 sm:gap-y-0 lg:gap-x-4;
   }

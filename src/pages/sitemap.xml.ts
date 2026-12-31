@@ -47,7 +47,8 @@ export const GET = async () => {
 	const collectionEntries = generateCollectionEntries(collections!);
 
 	// Combine post and page entries
-	const combinedEntries = postEntries + pageEntries + collectionEntries;
+	const directedFuzzingEntry = `<url><loc>${new URL(getPostLink("directed-fuzzing", true), import.meta.env.SITE).toString()}</loc></url>`;
+	const combinedEntries = postEntries + pageEntries + collectionEntries + directedFuzzingEntry;
 
 	// Construct the full sitemap
 	const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
